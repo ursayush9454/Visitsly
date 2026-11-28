@@ -1,0 +1,1653 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+  <head>
+    <meta charset="utf-8" />
+    <script>
+      (function () {
+        try {
+          var p = localStorage.getItem("vsLang");
+          if (!p) {
+            var g = JSON.parse(localStorage.getItem("vsGeo") || "null");
+            if (
+              g &&
+              g.c &&
+              Date.now() - g.t < 6048e5 &&
+              /^(SA|AE|QA|KW|BH|OM|JO|LB|SY|IQ|YE|EG|LY|TN|DZ|MA|SD|PS|MR|DJ|SO|KM)$/.test(
+                g.c,
+              )
+            )
+              p = "ar";
+          }
+          if (/[?&]lang=ar\b/.test(location.search)) p = "ar";
+          if (p === "ar") {
+            document.documentElement.lang = "ar";
+            document.documentElement.dir = "rtl";
+          }
+        } catch (e) {}
+      })();
+    </script>
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Live Demo: AI WhatsApp Agent for Real Estate | Visitsly</title>
+    <meta name="description" content="Chat with the Visitsly AI as a buyer and watch lead scoring, visit booking and the CRM update live. Try it in two minutes." />
+    <meta name="robots" content="index,follow,max-image-preview:large" />
+    <link rel="canonical" href="https://visitsly.com/demo.html" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Visitsly" />
+    <meta property="og:locale" content="en_AE" />
+    <meta property="og:title" content="Live Demo: AI WhatsApp Agent for Real Estate | Visitsly" />
+    <meta property="og:description" content="Chat with the Visitsly AI as a buyer and watch lead scoring, visit booking and the CRM update live. Try it in two minutes." />
+    <meta property="og:url" content="https://visitsly.com/demo.html" />
+    <meta property="og:image" content="https://visitsly.com/og-image.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Visitsly — AI real estate CRM and WhatsApp sales automation" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Live Demo: AI WhatsApp Agent for Real Estate | Visitsly" />
+    <meta name="twitter:description" content="Chat with the Visitsly AI as a buyer and watch lead scoring, visit booking and the CRM update live. Try it in two minutes." />
+    <meta name="twitter:image" content="https://visitsly.com/og-image.png" />
+    <meta name="theme-color" content="#2563eb" />
+    <link rel="icon" href="/favicon.ico" sizes="any" />
+    <link rel="icon" type="image/png" sizes="48x48" href="/assets/img/favicon-48.png" />
+    <link rel="icon" type="image/svg+xml" href="/assets/img/favicon.svg" />
+    <link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&amp;display=swap"
+      rel="stylesheet"
+    />
+    <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebPage", "@id": "https://visitsly.com/demo.html#webpage", "url": "https://visitsly.com/demo.html", "name": "Live Demo: AI WhatsApp Agent for Real Estate | Visitsly", "description": "Chat with the Visitsly AI as a buyer and watch lead scoring, visit booking and the CRM update live. Try it in two minutes.", "inLanguage": "en", "isPartOf": {"@id": "https://visitsly.com/#website"}, "breadcrumb": {"@id": "https://visitsly.com/demo.html#breadcrumb"}, "dateModified": "2026-11-28"}, {"@type": "BreadcrumbList", "@id": "https://visitsly.com/demo.html#breadcrumb", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://visitsly.com/"}, {"@type": "ListItem", "position": 2, "name": "Live Demo", "item": "https://visitsly.com/demo.html"}]}]}</script>
+    <style>
+      :root {
+        --font: "Plus Jakarta Sans", system-ui, sans-serif;
+      }
+      :root {
+        --bg: #ffffff;
+        --soft: #f5f8ff;
+        --soft2: #eaf1ff;
+        --line: #e2e8f5;
+        --ink: #0b1b3f;
+        --text: #1e2a4a;
+        --muted: #5b6788;
+        --blue: #2563eb;
+        --blue-d: #1d4ed8;
+        --indigo: #4f46e5;
+        --cyan: #06b6d4;
+        --sky: #38bdf8;
+        --green: #16a34a;
+        --wa: #25d366;
+        --gold: #f59e0b;
+        --pink: #e11d48;
+        --navy: #0b1b3f;
+      }
+      * {
+        box-sizing: border-box;
+      }
+      html {
+        scroll-behavior: smooth;
+      }
+      body {
+        margin: 0;
+        overflow-x: hidden;
+        background: var(--bg);
+        color: var(--text);
+        font-family: var(--font);
+        line-height: 1.6;
+        -webkit-font-smoothing: antialiased;
+      }
+      a {
+        color: inherit;
+        text-decoration: none;
+      }
+      .wrap {
+        max-width: 1180px;
+        margin: 0 auto;
+        padding: 0 22px;
+      }
+      section {
+        padding: 96px 0;
+        position: relative;
+      }
+      h1,
+      h2,
+      h3 {
+        line-height: 1.18;
+        margin: 0;
+        letter-spacing: -0.02em;
+        color: var(--ink);
+      }
+      [dir="rtl"] h1,
+      [dir="rtl"] h2,
+      [dir="rtl"] h3 {
+        letter-spacing: 0;
+        line-height: 1.35;
+      }
+      .eyebrow {
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+        font-size: 12.5px;
+        font-weight: 700;
+        letter-spacing: 0.1em;
+        text-transform: uppercase;
+        color: var(--blue);
+        background: var(--soft2);
+        border: 1px solid #d3e1ff;
+        padding: 6px 14px;
+        border-radius: 99px;
+        margin-bottom: 16px;
+      }
+      [dir="rtl"] .eyebrow {
+        letter-spacing: 0;
+        font-size: 13.5px;
+      }
+      .sec-head {
+        text-align: center;
+        max-width: 780px;
+        margin: 0 auto 56px;
+      }
+      .sec-head h2 {
+        font-size: clamp(30px, 4.2vw, 46px);
+        font-weight: 800;
+      }
+      .sec-head p {
+        color: var(--muted);
+        font-size: 17.5px;
+        margin: 16px 0 0;
+      }
+      .grad {
+        background: linear-gradient(
+          92deg,
+          #2563eb 0%,
+          #4f46e5 45%,
+          #06b6d4 100%
+        );
+        -webkit-background-clip: text;
+        background-clip: text;
+        color: transparent;
+      }
+      .btn {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        gap: 8px;
+        font-weight: 700;
+        font-size: 15px;
+        padding: 15px 26px;
+        border-radius: 14px;
+        transition:
+          transform 0.2s,
+          box-shadow 0.2s,
+          background 0.2s;
+        border: 0;
+        font-family: inherit;
+        cursor: pointer;
+      }
+      .btn-primary {
+        background: linear-gradient(135deg, #2563eb, #4f46e5);
+        color: #fff;
+        box-shadow: 0 12px 30px rgba(37, 99, 235, 0.35);
+      }
+      .btn-primary:hover {
+        transform: translateY(-2px);
+        box-shadow: 0 16px 40px rgba(37, 99, 235, 0.45);
+      }
+      .btn-ghost {
+        background: #fff;
+        border: 1px solid var(--line);
+        color: var(--ink);
+        box-shadow: 0 4px 14px rgba(11, 27, 63, 0.06);
+      }
+      .btn-ghost:hover {
+        border-color: #bcd0ff;
+        background: var(--soft);
+      }
+      .btn-wa {
+        background: var(--wa);
+        color: #fff;
+        box-shadow: 0 12px 30px rgba(37, 211, 102, 0.35);
+      }
+
+      .topbar {
+        background: linear-gradient(90deg, #1d4ed8, #4f46e5, #0891b2);
+        color: #e8efff;
+        font-size: 13px;
+        text-align: center;
+        padding: 8px 16px;
+      }
+      .topbar b {
+        color: #fff;
+      }
+
+      .nav {
+        position: sticky;
+        top: 0;
+        z-index: 50;
+        background: rgba(255, 255, 255, 0.85);
+        backdrop-filter: blur(16px);
+        border-bottom: 1px solid var(--line);
+      }
+      .nav .wrap {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        height: 72px;
+        gap: 16px;
+      }
+      .logo {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        font-size: 22px;
+      }
+      .logo-mark {
+        width: 38px;
+        height: 38px;
+        border-radius: 12px;
+        background: linear-gradient(135deg, #2563eb, #06b6d4);
+        display: grid;
+        place-items: center;
+        font-size: 19px;
+        box-shadow: 0 6px 18px rgba(37, 99, 235, 0.3);
+      }
+      .lw {
+        font-weight: 800;
+        letter-spacing: -0.02em;
+        color: var(--ink);
+        font-family: "Plus Jakarta Sans", sans-serif;
+      }
+      .lw span {
+        color: var(--blue);
+      }
+      .nav-links {
+        display: flex;
+        gap: 28px;
+        font-size: 14.5px;
+        color: var(--muted);
+        font-weight: 600;
+      }
+      .nav-links a:hover {
+        color: var(--blue);
+      }
+      .nav-right {
+        display: flex;
+        gap: 12px;
+        align-items: center;
+      }
+      .seg {
+        display: inline-flex;
+        background: var(--soft);
+        border: 1px solid var(--line);
+        border-radius: 12px;
+        padding: 3px;
+      }
+      .seg a,
+      .seg button {
+        font: inherit;
+        font-size: 13px;
+        font-weight: 700;
+        padding: 7px 14px;
+        border-radius: 9px;
+        color: var(--muted);
+        background: none;
+        border: 0;
+        cursor: pointer;
+      }
+      .seg .on {
+        background: #fff;
+        color: var(--blue);
+        box-shadow: 0 2px 8px rgba(11, 27, 63, 0.1);
+      }
+      .nav .btn {
+        padding: 11px 18px;
+        font-size: 14px;
+      }
+      .menu-btn {
+        display: none;
+        background: none;
+        border: 0;
+        color: var(--ink);
+        font-size: 26px;
+        cursor: pointer;
+      }
+
+      footer {
+        border-top: 1px solid var(--line);
+        padding: 56px 0 30px;
+        background: var(--soft);
+        margin-top: 96px;
+      }
+      .foot {
+        display: grid;
+        grid-template-columns: 1.6fr 1fr 1fr 1.3fr;
+        gap: 30px;
+      }
+      .foot p,
+      .foot a,
+      .foot li {
+        color: var(--muted);
+        font-size: 14px;
+      }
+      .foot h4 {
+        font-size: 14px;
+        margin: 0 0 14px;
+        color: var(--ink);
+      }
+      .foot ul {
+        list-style: none;
+        margin: 0;
+        padding: 0;
+        display: flex;
+        flex-direction: column;
+        gap: 9px;
+      }
+      .foot a:hover {
+        color: var(--blue);
+      }
+      .seo-text {
+        margin-top: 40px;
+        padding-top: 26px;
+        border-top: 1px solid var(--line);
+        color: #7a85a5;
+        font-size: 13px;
+        line-height: 1.8;
+      }
+      .seo-text h2 {
+        font-size: 14px;
+        color: var(--muted);
+        margin-bottom: 8px;
+        letter-spacing: 0;
+      }
+      .copy {
+        text-align: center;
+        color: var(--muted);
+        font-size: 12.5px;
+        margin-top: 26px;
+      }
+      .wa-float {
+        position: fixed;
+        inset-inline-end: 22px;
+        bottom: 22px;
+        z-index: 60;
+        width: 58px;
+        height: 58px;
+        border-radius: 50%;
+        background: #25d366;
+        display: grid;
+        place-items: center;
+        box-shadow: 0 10px 30px rgba(37, 211, 102, 0.45);
+        transition: transform 0.2s;
+      }
+      html[lang="ar"] {
+        --font:
+          "IBM Plex Sans Arabic", "Plus Jakarta Sans", system-ui, sans-serif;
+      }
+      html[lang="ar"] .en {
+        display: none !important;
+      }
+      html:not([lang="ar"]) .ar {
+        display: none !important;
+      }
+      .nav-right .seg {
+        margin-inline-end: 2px;
+      }
+      .nav-right .seg button {
+        padding: 7px 12px;
+      }
+      .hero-l {
+        padding: 56px 0 8px;
+        background: linear-gradient(180deg, #f3f7ff 0%, #fff 100%);
+      }
+      .hero-l .wrap,
+      .lw-wrap {
+        max-width: 900px;
+      }
+      .hero-l h1 {
+        font-size: clamp(32px, 5vw, 50px);
+        font-weight: 800;
+        margin: 6px 0 10px;
+      }
+      .upd {
+        color: var(--muted);
+        font-size: 14px;
+        font-weight: 600;
+      }
+      .lead {
+        font-size: 17px;
+        color: var(--text);
+        margin: 18px 0 0;
+      }
+      .chips {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 10px;
+        margin-top: 20px;
+      }
+      .chip {
+        display: inline-flex;
+        gap: 6px;
+        align-items: center;
+        background: #fff;
+        border: 1px solid var(--line);
+        border-radius: 99px;
+        padding: 8px 16px;
+        font-size: 13.5px;
+        font-weight: 700;
+        color: var(--ink);
+        box-shadow: 0 4px 14px rgba(11, 27, 63, 0.05);
+      }
+      .chip:hover {
+        border-color: #bcd0ff;
+        background: var(--soft);
+      }
+      .lw-wrap {
+        margin: 0 auto;
+        padding: 10px 22px 0;
+      }
+      .toc {
+        background: var(--soft);
+        border: 1px solid var(--line);
+        border-radius: 20px;
+        padding: 22px 26px;
+        margin: 26px 0 8px;
+      }
+      .toc b {
+        display: block;
+        color: var(--ink);
+        margin-bottom: 10px;
+      }
+      .toc ol {
+        margin: 0;
+        padding-inline-start: 22px;
+        columns: 2;
+        column-gap: 36px;
+        font-size: 14.5px;
+      }
+      .toc li {
+        break-inside: avoid;
+        padding: 3px 0;
+      }
+      .toc a {
+        color: var(--blue-d);
+        font-weight: 600;
+      }
+      .toc a:hover {
+        text-decoration: underline;
+      }
+      .lg {
+        padding: 34px 0 0;
+        scroll-margin-top: 90px;
+      }
+      .lg h2 {
+        font-size: clamp(21px, 2.6vw, 27px);
+        font-weight: 800;
+        display: flex;
+        align-items: center;
+        gap: 12px;
+        margin-bottom: 12px;
+      }
+      .lg .num {
+        flex: none;
+        width: 34px;
+        height: 34px;
+        border-radius: 10px;
+        background: var(--soft2);
+        color: var(--blue);
+        display: grid;
+        place-items: center;
+        font-size: 15px;
+        font-weight: 800;
+      }
+      .lg p,
+      .lg li {
+        font-size: 16px;
+        color: var(--text);
+      }
+      .lg p {
+        margin: 0 0 12px;
+      }
+      .lg ul {
+        margin: 0 0 12px;
+        padding-inline-start: 24px;
+      }
+      .lg li {
+        margin: 6px 0;
+      }
+      .lg a {
+        color: var(--blue-d);
+        text-decoration: underline;
+        text-underline-offset: 3px;
+      }
+      .lg.region > div {
+        background: #fff;
+        border: 1px solid var(--line);
+        border-inline-start: 5px solid var(--blue);
+        border-radius: 18px;
+        padding: 22px 24px;
+        box-shadow: 0 10px 30px rgba(11, 27, 63, 0.05);
+      }
+      .lg.region#uae > div {
+        border-inline-start-color: var(--cyan);
+      }
+      mark.ph {
+        background: #fff1b8;
+        color: #6b4e00;
+        padding: 0 5px;
+        border-radius: 5px;
+        font-weight: 700;
+      }
+      .xlink {
+        margin: 40px 0 0;
+        padding: 20px 24px;
+        border: 1px dashed #c8d6f5;
+        border-radius: 16px;
+        color: var(--muted);
+        font-size: 15px;
+      }
+      .xlink a {
+        color: var(--blue-d);
+        font-weight: 700;
+      }
+      @media (max-width: 860px) {
+        section {
+          padding: 0;
+        }
+        .toc ol {
+          columns: 1;
+        }
+        .lg.region > div {
+          padding: 18px;
+        }
+      }
+      @media print {
+        .nav,
+        .topbar,
+        .wa-float,
+        footer,
+        .chips {
+          display: none;
+        }
+      }
+
+      /* mobile nav + footer (shared with index.html) */
+      @media (max-width: 1000px){.nav-links{gap:18px}}
+      @media (max-width: 860px){
+        .nav-links{display:none;position:absolute;top:100%;left:0;right:0;flex-direction:column;gap:0;background:#fff;border-bottom:1px solid var(--line);padding:10px 22px}
+        .nav-links.open{display:flex}
+        .nav-links a{padding:12px 0}
+        .menu-btn{display:block}
+        .nav .btn{display:none}
+        .foot{grid-template-columns:1fr 1fr}
+      }
+      @media (max-width: 560px){.foot{grid-template-columns:1fr}.topbar{font-size:12px}}
+      .foot a[href^="tel:"]{unicode-bidi:isolate;direction:ltr;display:inline-block}
+
+      /* ---------- live demo page ---------- */
+      .hero-l.c .wrap{max-width:1180px}
+      .dm-wrap{max-width:1180px;margin:0 auto;padding:28px 22px 0}
+      .dsteps{list-style:none;margin:0 0 22px;padding:0;display:grid;grid-template-columns:repeat(5,1fr);gap:10px}
+      .dsteps li{display:flex;align-items:center;gap:8px;background:#fff;border:1px solid var(--line);border-radius:14px;padding:10px 12px;font-size:13px;font-weight:700;color:var(--muted);transition:all .3s}
+      .dsteps li b{flex:none;width:24px;height:24px;border-radius:50%;background:var(--soft2);color:var(--blue);display:grid;place-items:center;font-size:12px}
+      .dsteps li.act{border-color:var(--blue);color:var(--ink);box-shadow:0 6px 18px rgba(37,99,235,.15)}
+      .dsteps li.done{background:#f0fdf4;border-color:#bbf7d0;color:#15803d}
+      .dsteps li.done b{background:#16a34a;color:#fff}
+      .dgrid>*{min-width:0}.dgrid{display:grid;grid-template-columns:390px 1fr;gap:26px;align-items:start}
+      .phone{background:#fff;border:1px solid var(--line);border-radius:26px;box-shadow:0 24px 60px rgba(11,27,63,.14);overflow:hidden;display:flex;flex-direction:column;height:640px}
+      .ph-head{display:flex;align-items:center;gap:12px;padding:14px 16px;background:linear-gradient(135deg,#1d4ed8,#4f46e5 60%,#0891b2);color:#fff}
+      .ph-av{width:40px;height:40px;border-radius:50%;background:rgba(255,255,255,.2);display:grid;place-items:center;font-size:20px}
+      .ph-t{flex:1;line-height:1.3}.ph-t b{display:block;font-size:15px}.ph-t small{font-size:12px;opacity:.85}
+      .ph-rs{background:rgba(255,255,255,.18);color:#fff;border:0;width:34px;height:34px;border-radius:50%;font-size:18px;cursor:pointer}
+      .ph-chat{flex:1;overflow-y:auto;padding:16px 14px;background:#eef3ff;display:flex;flex-direction:column;gap:10px;scroll-behavior:smooth}
+      .msg{max-width:84%;padding:10px 13px 6px;border-radius:16px;font-size:14px;line-height:1.5;color:var(--ink);box-shadow:0 2px 6px rgba(11,27,63,.06);animation:pop .25s ease}
+      @keyframes pop{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+      .msg.bot{align-self:flex-start;background:#fff;border:1px solid var(--line);border-end-start-radius:4px}
+      .msg.me{align-self:flex-end;background:linear-gradient(135deg,#2563eb,#4f46e5);color:#fff;border-end-end-radius:4px}
+      .msg .tg{display:block;font-size:11px;font-weight:800;color:var(--blue);margin-bottom:2px}
+      .msg time{display:block;text-align:end;font-size:10.5px;opacity:.65;margin-top:2px}
+      .msg .slots{display:flex;flex-direction:column;gap:6px;margin:8px 0 4px}
+      .msg .slots button{font:inherit;font-size:13.5px;font-weight:700;padding:9px 12px;border-radius:10px;border:1px solid #bcd0ff;background:var(--soft);color:var(--blue-d);cursor:pointer;text-align:start}
+      .msg .slots button:hover:not([disabled]){background:var(--soft2)}
+      .msg .slots button[disabled]{opacity:.55;cursor:default}
+      .msg .pin{display:flex;gap:8px;align-items:center;background:var(--soft);border:1px solid var(--line);border-radius:10px;padding:8px 10px;margin-top:8px;font-size:13px;font-weight:700;color:var(--ink)}
+      .typing{align-self:flex-start;background:#fff;border:1px solid var(--line);border-radius:16px;padding:12px 14px;display:flex;gap:4px}
+      .typing i{width:7px;height:7px;border-radius:50%;background:#9aa7c7;animation:bl 1s infinite}.typing i:nth-child(2){animation-delay:.15s}.typing i:nth-child(3){animation-delay:.3s}
+      @keyframes bl{0%,60%,100%{opacity:.3;transform:none}30%{opacity:1;transform:translateY(-3px)}}
+      .ph-chips{display:flex;gap:8px;overflow-x:auto;padding:10px 12px;background:#fff;border-top:1px solid var(--line);scrollbar-width:none}
+      .ph-chips:empty{display:none}.ph-chips::-webkit-scrollbar{display:none}
+      .ph-chips button{flex:none;font:inherit;font-size:13px;font-weight:700;padding:8px 14px;border-radius:99px;border:1px solid #bcd0ff;background:var(--soft);color:var(--blue-d);cursor:pointer;white-space:nowrap}
+      .ph-chips button:hover{background:var(--soft2)}
+      .ph-chips button.cta{background:linear-gradient(135deg,#2563eb,#4f46e5);color:#fff;border-color:transparent}
+      .ph-in{display:flex;gap:8px;padding:10px 12px 14px;background:#fff}
+      .ph-in input{flex:1;font:inherit;font-size:14px;padding:12px 16px;border-radius:99px;border:1px solid var(--line);background:var(--soft);outline:none;min-width:0}
+      .ph-in input:focus{border-color:var(--blue);box-shadow:0 0 0 3px rgba(37,99,235,.14);background:#fff}
+      .ph-in button{flex:none;width:44px;height:44px;border-radius:50%;border:0;background:linear-gradient(135deg,#2563eb,#4f46e5);color:#fff;font-size:16px;cursor:pointer}
+      html[dir=rtl] .ph-in button{transform:scaleX(-1)}
+      .dpanel{background:#fff;border:1px solid var(--line);border-radius:22px;box-shadow:0 20px 50px rgba(11,27,63,.08);padding:20px;min-height:640px}
+      .ltoast{display:none;align-items:center;gap:10px;background:linear-gradient(90deg,#eff6ff,#eef2ff);border:1px solid #c7d7ff;border-radius:14px;padding:10px 14px;font-size:13.5px;margin-bottom:14px;color:var(--ink)}
+      .ltoast.show{display:flex;animation:pop .3s}
+      .dtabs{display:flex;gap:6px;overflow-x:auto;margin-bottom:18px;background:var(--soft);padding:4px;border-radius:14px;border:1px solid var(--line);scrollbar-width:none}
+      .dtabs button{flex:1;font:inherit;font-size:13.5px;font-weight:700;padding:10px 12px;border-radius:10px;border:0;background:none;color:var(--muted);cursor:pointer;white-space:nowrap}
+      .dtabs button.on{background:#fff;color:var(--blue);box-shadow:0 2px 8px rgba(11,27,63,.1)}
+      .dtabs button.ping::after{content:"";display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--pink);margin-inline-start:6px}
+      .tp{display:none}.tp.on{display:block}
+      .hint{color:var(--muted);font-size:13px;margin:12px 0 0}
+      .sc-top{display:flex;align-items:center;gap:22px;flex-wrap:wrap}
+      .ring{--p:0;--c:#9aa7c7;width:132px;height:132px;border-radius:50%;background:conic-gradient(var(--c) calc(var(--p)*1%),var(--soft2) 0);display:grid;place-items:center;position:relative;flex:none}
+      .ring::before{content:"";position:absolute;inset:11px;background:#fff;border-radius:50%}
+      .ring span{position:relative;font-size:38px;font-weight:800;color:var(--ink)}
+      .badge{display:inline-block;padding:7px 16px;border-radius:99px;font-weight:800;font-size:14px;background:#eef2f9;color:#5b6788;transition:all .3s}
+      .badge.int{background:#fef3c7;color:#b45309}.badge.hot{background:#ffe4e9;color:#be123c}.badge.ready{background:#dcfce7;color:#15803d}
+      .sum{margin-top:22px;border:1px solid var(--line);border-radius:16px;background:var(--soft);padding:16px 18px}
+      .sum-h{font-weight:800;color:var(--ink);font-size:14px;margin-bottom:8px}
+      .sum dl{margin:0}.sum dl div{display:flex;justify-content:space-between;gap:14px;padding:9px 0;border-top:1px dashed #d5def2;font-size:14px}
+      .sum dt{color:var(--muted);font-weight:600}.sum dd{margin:0;font-weight:700;color:var(--ink);text-align:end}
+      .sum dd.upd2{animation:flash 1s}
+      @keyframes flash{0%{background:#fef9c3}100%{background:transparent}}
+      .cal{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:14px}
+      .day{border:1px solid var(--line);border-radius:16px;padding:12px;background:#fff}
+      .day h4{margin:0 0 8px;font-size:13px;color:var(--muted);font-weight:800;text-transform:uppercase;letter-spacing:.04em}
+      .day h4 b{display:block;font-size:24px;color:var(--ink);letter-spacing:0;text-transform:none}
+      .slot{font-size:12.5px;font-weight:700;padding:7px 9px;border-radius:9px;margin-top:6px;background:var(--soft);color:var(--muted);border:1px solid var(--line)}
+      .slot.taken{background:#f1f3f9;text-decoration:line-through;opacity:.6}
+      .slot.open{color:var(--blue-d);border-color:#bcd0ff;background:#eff4ff}
+      .slot.mine{background:linear-gradient(135deg,#16a34a,#22c55e);color:#fff;border-color:transparent;animation:pop .4s}
+      .rem{list-style:none;padding:0;margin:18px 0 0;display:flex;flex-direction:column;gap:9px}
+      .rem li{display:flex;gap:10px;align-items:center;font-size:14px;color:var(--muted);font-weight:600}
+      .rem li i{font-style:normal;width:24px;height:24px;border-radius:50%;display:grid;place-items:center;background:var(--soft2);font-size:12px;flex:none}
+      .rem li.ok{color:var(--ink)}.rem li.ok i{background:#16a34a;color:#fff}
+      .agent .empty{border:1px dashed #c7d3ee;border-radius:16px;padding:34px 20px;text-align:center;color:var(--muted);font-size:14px;margin-top:14px}
+      .wa-card{margin-top:14px;background:#e7fbe0;border:1px solid #c9eec0;border-radius:16px;padding:14px 16px;font-size:14px;line-height:1.7;color:#13341b;animation:pop .4s;white-space:pre-line}
+      .wa-card .wh{display:flex;align-items:center;gap:8px;font-weight:800;margin-bottom:6px;white-space:normal}
+      .wa-card .wh span{width:28px;height:28px;border-radius:50%;background:var(--wa);display:grid;place-items:center;font-size:14px}
+      .kpis2{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+      .kpis2 div{background:var(--soft);border:1px solid var(--line);border-radius:14px;padding:12px 14px}
+      .kpis2 small{display:block;color:var(--muted);font-size:12px;font-weight:700}.kpis2 b{font-size:26px;color:var(--ink)}
+      .kpis2 b.bump{animation:flash 1.2s;color:var(--blue)}
+      .tbl-w{overflow-x:auto;margin-top:14px;border:1px solid var(--line);border-radius:14px}
+      .tbl{width:100%;border-collapse:collapse;font-size:13.5px;min-width:420px}
+      .tbl th{background:var(--soft);color:var(--muted);text-align:start;font-weight:700;padding:10px 12px;font-size:12px}
+      .tbl td{padding:11px 12px;border-top:1px solid var(--line);color:var(--ink);font-weight:600}
+      .tbl tr.me td{background:#eff6ff;animation:flash 1.5s}
+      .pill{display:inline-block;padding:3px 10px;border-radius:99px;font-size:12px;font-weight:800;background:#eef2f9;color:#5b6788}
+      .pill.int{background:#fef3c7;color:#b45309}.pill.hot{background:#ffe4e9;color:#be123c}.pill.ready{background:#dcfce7;color:#15803d}
+      .more{padding-top:56px}
+      .sec-h{text-align:center;margin-bottom:24px}.sec-h h2{font-size:clamp(26px,4vw,38px);font-weight:800;color:var(--ink);margin:0 0 6px}.sec-h p{margin:0;color:var(--muted)}
+      .mgrid{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+      .mcard{background:#fff;border:1px solid var(--line);border-radius:22px;padding:26px;box-shadow:0 12px 34px rgba(11,27,63,.06)}
+      .mc-i{width:48px;height:48px;border-radius:14px;background:linear-gradient(135deg,#2563eb,#06b6d4);display:grid;place-items:center;font-size:22px;box-shadow:0 6px 18px rgba(37,99,235,.3)}
+      .mcard h3{margin:14px 0 6px;font-size:20px;color:var(--ink)}.mcard p{margin:0 0 16px;color:var(--muted);font-size:14.5px}
+      .tag{font-size:11px;background:#fef3c7;color:#b45309;padding:3px 9px;border-radius:99px;vertical-align:middle;font-weight:800}
+      .ml{display:block;font-size:13.5px;font-weight:700;color:var(--ink);margin-bottom:12px}
+      .ml select{display:block;width:100%;margin-top:6px;font:inherit;font-size:15px;padding:12px 14px;border-radius:14px;border:1px solid var(--line);background:var(--soft);color:var(--ink)}
+      .mcard .btn{padding:12px 20px;font-size:14.5px}
+      .bar{height:8px;border-radius:99px;background:var(--soft2);margin-top:16px;overflow:hidden}.bar i{display:block;height:100%;width:0;background:linear-gradient(90deg,#2563eb,#06b6d4);transition:width .15s linear}
+      .cres{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:14px}
+      .cres div{background:var(--soft);border:1px solid var(--line);border-radius:12px;padding:10px;text-align:center;animation:pop .4s}
+      .cres b{display:block;font-size:20px;color:var(--ink)}.cres small{font-size:12px;color:var(--muted);font-weight:700}
+      .call{margin-top:14px;display:flex;flex-direction:column;gap:8px;min-height:60px;max-height:380px;overflow-y:auto}
+      .call div{max-width:92%;padding:9px 13px;border-radius:14px;font-size:14px;animation:pop .3s}
+      .call .ai{align-self:flex-start;background:var(--soft2);color:var(--ink)}.call .ld{align-self:flex-end;background:#f1f3f9;color:var(--ink)}
+      .call .ok{align-self:center;background:#dcfce7;color:#15803d;font-weight:800}
+      .call b{display:block;font-size:11px;color:var(--blue);margin-bottom:1px}
+      .cta2{margin-top:56px;text-align:center;background:linear-gradient(135deg,#1d4ed8,#4f46e5 55%,#0891b2);color:#fff;border-radius:26px;padding:48px 24px}
+      .cta2 h2{margin:0 0 8px;font-size:clamp(24px,4vw,36px);font-weight:800}.cta2 p{margin:0 auto 22px;max-width:560px;opacity:.9}
+      .cta2 .btn-ghost{background:rgba(255,255,255,.14);border-color:rgba(255,255,255,.3);color:#fff;box-shadow:none}
+      .cta2 .btn-ghost:hover{background:rgba(255,255,255,.24)}
+      @media (max-width:980px){.dgrid{grid-template-columns:minmax(0,1fr)}.phone{height:600px;max-width:460px;margin:0 auto;width:100%}.dpanel{min-height:0}.mgrid{grid-template-columns:1fr}.dsteps{grid-template-columns:repeat(5,minmax(120px,1fr));overflow-x:auto}}
+      @media (max-width:560px){.cal{grid-template-columns:1fr}.cres{grid-template-columns:1fr}.dm-wrap{padding-inline:16px}}
+
+      .nav-links{align-items:center}
+      .nav-links a.nav-demo{color:#fff;background:linear-gradient(135deg,#2563eb,#4f46e5);padding:6px 14px;border-radius:99px;box-shadow:0 6px 16px rgba(37,99,235,.3)}
+      .nav-links a.nav-demo:hover{color:#fff;transform:translateY(-1px)}
+
+      /* responsive scale: small laptops down, big screens up */
+      @media (min-width:1021px) and (max-width:1440px){html{zoom:.93}}
+      @media (min-width:1021px) and (max-width:1200px){html{zoom:.88}}
+      @media (min-width:1700px){html{zoom:1.15}}
+      @media (min-width:2000px){html{zoom:1.35}}
+      @media (min-width:2560px){html{zoom:1.7}}
+      @media (min-width:3200px){html{zoom:2.1}}
+
+      .nav-links a.nav-m{display:none}
+      .nav .btn.nav-live{padding:10px 16px;font-size:14px;white-space:nowrap}
+      .sec-cta{display:flex;gap:14px;justify-content:center;flex-wrap:wrap;margin:44px 0 56px}
+      @media (max-width:1000px){.nav .btn.nav-live{display:none}}
+      @media (max-width:860px){.nav-links a.nav-m{display:block;font-weight:700;color:var(--blue)}.sec-cta .btn{flex:1 1 220px;justify-content:center}}
+      @media (max-width:860px){.nav-links a.nav-demo{padding:8px 16px;margin:8px 0;align-self:flex-start}}
+
+      /* ---------- lead management system ---------- */
+      .lm{background:#fff;border:1px solid var(--line);border-radius:26px;box-shadow:0 24px 60px rgba(11,27,63,.1);overflow:hidden}
+      .lm-top{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap;padding:18px 22px;background:linear-gradient(135deg,#1d4ed8,#4f46e5 60%,#0891b2);color:#fff}
+      .lm-top h3{color:#fff;font-size:18px;display:flex;align-items:center;gap:10px}.lm-top small{opacity:.85;font-size:12.5px;display:block;margin-top:2px}
+      .live-dot{display:inline-block;width:9px;height:9px;border-radius:50%;background:#4ade80;box-shadow:0 0 0 0 rgba(74,222,128,.7);animation:lmp 1.6s infinite}
+      @keyframes lmp{70%{box-shadow:0 0 0 10px rgba(74,222,128,0)}100%{box-shadow:0 0 0 0 rgba(74,222,128,0)}}
+      .lm-top .btn{background:#fff;color:var(--blue-d);padding:10px 18px;font-size:13.5px;box-shadow:0 6px 18px rgba(0,0,0,.18)}
+      .lm-kpi{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;padding:18px 22px 0}
+      .lm-kpi div{background:var(--soft);border:1px solid var(--line);border-radius:16px;padding:12px 14px}
+      .lm-kpi small{display:block;color:var(--muted);font-size:12px;font-weight:700}.lm-kpi b{font-size:26px;color:var(--ink)}.lm-kpi b.bump{animation:flash 1.2s;color:var(--blue)}
+      .lm-bar{display:flex;gap:10px;flex-wrap:wrap;align-items:center;padding:16px 22px}
+      .lm-bar input{flex:1;min-width:160px;font:inherit;font-size:14px;padding:10px 16px;border-radius:99px;border:1px solid var(--line);background:var(--soft);outline:none}
+      .lm-bar input:focus{border-color:var(--blue);box-shadow:0 0 0 3px rgba(37,99,235,.14);background:#fff}
+      .lm-f{display:flex;gap:6px;background:var(--soft);border:1px solid var(--line);border-radius:99px;padding:3px}
+      .lm-f button{font:inherit;font-size:13px;font-weight:700;border:0;background:none;color:var(--muted);padding:7px 13px;border-radius:99px;cursor:pointer;white-space:nowrap}
+      .lm-f button.on{background:#fff;color:var(--blue);box-shadow:0 2px 8px rgba(11,27,63,.1)}
+      .lm-board{display:grid;grid-template-columns:repeat(5,minmax(228px,1fr));gap:14px;overflow-x:auto;padding:0 22px 22px}
+      .lm-col{background:var(--soft);border:1px solid var(--line);border-radius:18px;padding:10px;min-height:260px;transition:background .2s,border-color .2s}
+      .lm-col.over{background:#e3ecff;border-color:var(--blue)}
+      .lm-ch{display:flex;align-items:center;gap:8px;font-size:13px;font-weight:800;color:var(--ink);padding:4px 6px 10px}
+      .lm-ch i{width:10px;height:10px;border-radius:50%;background:var(--c)}.lm-ch em{margin-inline-start:auto;font-style:normal;background:#fff;border:1px solid var(--line);border-radius:99px;padding:1px 9px;font-size:12px;color:var(--muted)}
+      .lm-card{background:#fff;border:1px solid var(--line);border-radius:14px;padding:12px;margin-bottom:9px;cursor:grab;box-shadow:0 3px 10px rgba(11,27,63,.05);transition:transform .18s,box-shadow .18s,border-color .18s;animation:pop .3s}
+      .lm-card:hover{transform:translateY(-2px);border-color:#bcd0ff;box-shadow:0 10px 24px rgba(37,99,235,.14)}
+      .lm-card.live{border-color:var(--blue);background:linear-gradient(180deg,#f3f7ff,#fff);cursor:pointer}
+      .lm-card.drag{opacity:.4}
+      .lm-r1{display:flex;justify-content:space-between;align-items:center;gap:8px;font-weight:800;color:var(--ink);font-size:14px}
+      .lm-r2{display:flex;justify-content:space-between;align-items:center;margin-top:8px;font-size:12px;color:var(--muted);font-weight:600}
+      .lm-av{width:24px;height:24px;border-radius:50%;background:linear-gradient(135deg,#2563eb,#06b6d4);color:#fff;display:grid;place-items:center;font-size:11px;font-weight:800;flex:none}
+      .lm-tag{font-size:10px;background:var(--pink);color:#fff;border-radius:99px;padding:2px 8px;font-weight:800;margin-inline-start:6px;vertical-align:middle}
+      .lm-fu{margin-top:8px;font-size:11.5px;font-weight:700;color:#b45309;background:#fef3c7;border-radius:8px;padding:4px 8px;display:inline-block}
+      .lm-empty{border:1px dashed #c7d3ee;border-radius:12px;text-align:center;color:var(--muted);font-size:12.5px;padding:22px 8px}
+      .lm-list{padding:0 22px 22px}
+      .lm-list .tbl tr{cursor:pointer}.lm-list .tbl tbody tr:hover td{background:var(--soft)}
+      .lm-ov{position:fixed;inset:0;background:rgba(11,27,63,.45);backdrop-filter:blur(3px);z-index:80;display:none}
+      .lm-ov.on{display:block}
+      .lm-dr{position:fixed;inset-block:0;inset-inline-end:0;width:min(420px,100%);background:#fff;z-index:81;box-shadow:-20px 0 60px rgba(11,27,63,.25);transform:translateX(105%);transition:transform .3s;overflow-y:auto;padding:22px}
+      [dir=rtl] .lm-dr{transform:translateX(-105%)}.lm-dr.on{transform:none}
+      .lm-x{float:inline-end;border:0;background:var(--soft2);width:34px;height:34px;border-radius:50%;font-size:16px;cursor:pointer}
+      .lm-dr h3{font-size:22px;margin:4px 0 4px}.lm-dr .sub{color:var(--muted);font-size:13.5px;font-weight:600}
+      .lm-dr .grid2{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:18px 0}
+      .lm-dr .grid2 div{background:var(--soft);border:1px solid var(--line);border-radius:12px;padding:10px 12px}
+      .lm-dr .grid2 small{display:block;color:var(--muted);font-size:11.5px;font-weight:700}.lm-dr .grid2 b{color:var(--ink);font-size:14px}
+      .lm-tl{list-style:none;margin:10px 0 18px;padding:0;border-inline-start:2px solid var(--soft2);padding-inline-start:16px}
+      .lm-tl li{position:relative;font-size:13.5px;font-weight:600;color:var(--ink);padding:6px 0}
+      .lm-tl li::before{content:"";position:absolute;inset-inline-start:-23px;top:11px;width:12px;height:12px;border-radius:50%;background:#16a34a;border:2px solid #fff}
+      .lm-tl li small{display:block;color:var(--muted);font-weight:600;font-size:11.5px}
+      .lm-act{display:flex;flex-direction:column;gap:9px}.lm-act .btn{padding:12px 16px;font-size:14px}
+      .lm-toast{position:fixed;inset-inline-start:50%;bottom:26px;transform:translateX(-50%) translateY(30px);background:var(--navy);color:#fff;padding:12px 20px;border-radius:14px;font-size:14px;font-weight:700;opacity:0;pointer-events:none;transition:all .3s;z-index:90;box-shadow:0 14px 34px rgba(0,0,0,.3)}
+      .lm-toast.on{opacity:1;transform:translateX(-50%) translateY(0)}
+      @media (max-width:760px){.lm-kpi{grid-template-columns:1fr 1fr}.lm-bar,.lm-kpi,.lm-board,.lm-list{padding-inline:14px}}
+    
+      /* keep anchors / auto-scroll clear of the sticky navbar */
+      html{scroll-padding-top:96px}
+      section[id],.lg[id],[id].vs-anim,.vs-anim{scroll-margin-top:96px}
+    </style>
+      <link rel="stylesheet" href="assets/css/saas.css" />
+  </head>
+  <body>
+    <div class="topbar">
+      <span class="en" lang="en"
+        >🚀 <b>Visitsly</b> — the ultimate visit booking AI system for real
+        estate</span
+      ><span class="ar" lang="ar"
+        >🚀 <b>Visitsly</b> — نظام حجز المعاينات العقارية الأمثل بالذكاء
+        الاصطناعي</span
+      >
+    </div>
+    <nav class="nav" aria-label="Main">
+      <div class="wrap">
+        <a href="/" class="logo" aria-label="Visitsly"
+          ><div class="logo-mark">🏠</div>
+          <b class="lw">Visit<span>sly</span></b></a
+        >
+        <div class="nav-links" id="navLinks">
+          <a href="/"><span class="en" lang="en">Home</span><span class="ar" lang="ar">الرئيسية</span></a
+          ><a href="/real-estate-sales-automation/"><span class="en" lang="en">Solutions</span><span class="ar" lang="ar">الحلول</span></a
+          ><a href="/#how-it-works"
+            ><span class="en" lang="en">How it works</span
+            ><span class="ar" lang="ar">كيف يعمل</span></a
+          ><a href="/#features"
+            ><span class="en" lang="en">Features</span><span class="ar" lang="ar">المزايا</span></a
+          ><a href="/#calculator"
+            ><span class="en" lang="en">ROI</span><span class="ar" lang="ar">العائد</span></a
+          ><a href="/pricing/"
+            ><span class="en" lang="en">Pricing</span><span class="ar" lang="ar">الأسعار</span></a
+          ><a href="contact.html"
+            ><span class="en" lang="en">Contact</span><span class="ar" lang="ar">تواصل معنا</span></a
+          ><a class="nav-m" href="demo.html"><span class="en" lang="en">Live Demo</span><span class="ar" lang="ar">عرض مباشر</span></a
+          ><a class="nav-m" href="/contact.html"><span class="en" lang="en">Book free demo</span><span class="ar" lang="ar">احجز عرضاً مجانياً</span></a>
+        </div>
+        <div class="nav-right">
+          <div
+            class="seg"
+            role="group"
+            aria-label="Language / اللغة"
+            id="langSeg"
+          >
+            <button
+              type="button"
+              data-lang="en"
+              lang="en"
+              class="on"
+              aria-pressed="true"
+            >
+              EN</button
+            ><button
+              type="button"
+              data-lang="ar"
+              lang="ar"
+              aria-pressed="false"
+            >
+              العربية
+            </button>
+          </div>
+          <a class="btn btn-ghost nav-live" href="demo.html"><span class="en" lang="en">▶ Live demo</span><span class="ar" lang="ar">▶ عرض مباشر</span></a>
+          <a
+            class="btn btn-primary"
+            href="/contact.html"
+            ><span class="en" lang="en">Book free demo</span
+            ><span class="ar" lang="ar">احجز عرضاً مجانياً</span></a
+          >
+          <button
+            class="menu-btn"
+            aria-label="Menu"
+            onclick="
+              document.getElementById('navLinks').classList.toggle('open')
+            "
+          >
+            ☰
+          </button>
+        </div>
+      </div>
+    </nav>
+    <header class="hero-l c">
+      <div class="wrap">
+        <div class="eyebrow"><span class="en" lang="en">Live demo</span><span class="ar" lang="ar">عرض مباشر</span></div>
+        <h1><span class="en" lang="en">Try Visitsly Live in 2 Minutes</span><span class="ar" lang="ar">جرّب Visitsly مباشرة — في دقيقتين</span></h1>
+        <p class="lead"><span class="en" lang="en">You are the buyer. Message our AI on WhatsApp, ask about price, location or payment plans, and book a site visit. Watch lead scoring, visit booking, the agent alert and the CRM update live on the right.</span><span class="ar" lang="ar">أنت المشتري الآن. راسل مساعدنا الذكي على واتساب واسأل عن السعر والموقع وخطة الدفع واحجز معاينة. شاهد تقييم العميل وحجز المعاينة وتنبيه الوكيل والـ CRM تتحدث مباشرة على اليمين.</span></p>
+        <div class="chips" style="align-items:center">
+          <div class="seg" role="group" aria-label="Region">
+            <button type="button" data-reg="in" class="on" aria-pressed="true">🇮🇳 <span class="en" lang="en">India demo</span><span class="ar" lang="ar">عرض الهند</span></button><button type="button" data-reg="ae" aria-pressed="false">🇦🇪 <span class="en" lang="en">UAE demo</span><span class="ar" lang="ar">عرض الإمارات</span></button>
+          </div>
+          <a class="chip" href="#leads">📊 <span class="en" lang="en">Lead management ↓</span><span class="ar" lang="ar">إدارة العملاء ↓</span></a><span class="upd"><span class="en" lang="en">Sample data. Nothing is sent anywhere.</span><span class="ar" lang="ar">بيانات تجريبية. لا يتم إرسال أي شيء.</span></span>
+        </div>
+      </div>
+    </header>
+    <main>
+      <section class="dm-wrap">
+        <ol class="dsteps" id="dsteps">
+          <li data-s="1"><b>1</b><span class="en" lang="en">Lead captured</span><span class="ar" lang="ar">استقبال العميل</span></li>
+          <li data-s="2"><b>2</b><span class="en" lang="en">AI engages</span><span class="ar" lang="ar">الرد الذكي</span></li>
+          <li data-s="3"><b>3</b><span class="en" lang="en">Lead scored</span><span class="ar" lang="ar">تقييم العميل</span></li>
+          <li data-s="4"><b>4</b><span class="en" lang="en">Visit booked</span><span class="ar" lang="ar">حجز المعاينة</span></li>
+          <li data-s="5"><b>5</b><span class="en" lang="en">Agent alerted</span><span class="ar" lang="ar">تنبيه الوكيل</span></li>
+        </ol>
+        <div class="dgrid">
+          <div class="phone" aria-label="WhatsApp demo">
+            <div class="ph-head">
+              <div class="ph-av">🏠</div>
+              <div class="ph-t"><b>Visitsly AI Assistant</b><small><span class="en" lang="en">online · replies in 3 sec</span><span class="ar" lang="ar">متصل · يرد خلال 3 ثوانٍ</span></small></div>
+              <button type="button" class="ph-rs" id="restart" title="Restart">↻</button>
+            </div>
+            <div class="ph-chat" id="chat" aria-live="polite"></div>
+            <div class="ph-chips" id="chips"></div>
+            <form class="ph-in" id="chatForm" autocomplete="off">
+              <input id="chatIn" type="text" maxlength="140" data-ph-en="Type like a buyer… e.g. what is the price?" data-ph-ar="اكتب كأنك مشترٍ… مثال: كم السعر؟" placeholder="Type like a buyer…">
+              <button type="submit" aria-label="Send">➤</button>
+            </form>
+          </div>
+
+          <div class="dpanel">
+            <div class="ltoast" id="ltoast"></div>
+            <div class="dtabs" id="dtabs" role="tablist">
+              <button type="button" data-t="score" class="on">🎯 <span class="en" lang="en">Lead score</span><span class="ar" lang="ar">تقييم العميل</span></button>
+              <button type="button" data-t="visit">📅 <span class="en" lang="en">Site visits</span><span class="ar" lang="ar">المعاينات</span></button>
+              <button type="button" data-t="agent">🔔 <span class="en" lang="en">Agent alert</span><span class="ar" lang="ar">تنبيه الوكيل</span></button>
+              <button type="button" data-t="crm">📊 CRM</button>
+            </div>
+
+            <div class="tp on" data-p="score">
+              <div class="sc-top">
+                <div class="ring" id="ring"><span id="ringN">0</span></div>
+                <div>
+                  <div class="badge" id="badge"></div>
+                  <p class="hint"><span class="en" lang="en">Scored 0–100 from the conversation: budget, timeline and intent.</span><span class="ar" lang="ar">يُقيَّم من 0 إلى 100 من المحادثة: الميزانية والجدول الزمني والنية.</span></p>
+                </div>
+              </div>
+              <div class="sum">
+                <div class="sum-h">🧾 <span class="en" lang="en">AI summary</span><span class="ar" lang="ar">ملخص الذكاء الاصطناعي</span></div>
+                <dl>
+                  <div><dt><span class="en" lang="en">Looking for</span><span class="ar" lang="ar">يبحث عن</span></dt><dd id="s_need">—</dd></div>
+                  <div><dt><span class="en" lang="en">Budget</span><span class="ar" lang="ar">الميزانية</span></dt><dd id="s_bud">—</dd></div>
+                  <div><dt><span class="en" lang="en">Timeline</span><span class="ar" lang="ar">الجدول الزمني</span></dt><dd id="s_time">—</dd></div>
+                  <div><dt><span class="en" lang="en">Intent</span><span class="ar" lang="ar">النية</span></dt><dd id="s_int">—</dd></div>
+                  <div><dt><span class="en" lang="en">Site visit</span><span class="ar" lang="ar">المعاينة</span></dt><dd id="s_vis">—</dd></div>
+                </dl>
+              </div>
+            </div>
+
+            <div class="tp" data-p="visit">
+              <p class="hint" style="margin-top:0"><span class="en" lang="en">The AI offers open slots, confirms the visit and sends the location and reminders.</span><span class="ar" lang="ar">يعرض المساعد المواعيد المتاحة ويؤكد المعاينة ويرسل الموقع والتذكيرات.</span></p>
+              <div class="cal" id="cal"></div>
+              <ul class="rem" id="rem"></ul>
+            </div>
+
+            <div class="tp" data-p="agent">
+              <p class="hint" style="margin-top:0"><span class="en" lang="en">Your agent gets the hot lead on WhatsApp with the full context.</span><span class="ar" lang="ar">يصل العميل الساخن إلى الوكيل على واتساب مع كامل السياق.</span></p>
+              <div class="agent" id="agent"><div class="empty"><span class="en" lang="en">Book a visit in the chat to see the alert your agent receives.</span><span class="ar" lang="ar">احجز معاينة في المحادثة لترى التنبيه الذي يصل إلى الوكيل.</span></div></div>
+            </div>
+
+            <div class="tp" data-p="crm">
+              <div class="kpis2">
+                <div><small><span class="en" lang="en">New leads</span><span class="ar" lang="ar">عملاء جدد</span></small><b id="k1">128</b></div>
+                <div><small><span class="en" lang="en">Hot leads</span><span class="ar" lang="ar">عملاء ساخنون</span></small><b id="k2">34</b></div>
+                <div><small><span class="en" lang="en">Visits booked</span><span class="ar" lang="ar">معاينات محجوزة</span></small><b id="k3">19</b></div>
+              </div>
+              <div class="tbl-w"><table class="tbl">
+                <thead><tr><th><span class="en" lang="en">Lead</span><span class="ar" lang="ar">العميل</span></th><th><span class="en" lang="en">Source</span><span class="ar" lang="ar">المصدر</span></th><th><span class="en" lang="en">Score</span><span class="ar" lang="ar">التقييم</span></th><th><span class="en" lang="en">Status</span><span class="ar" lang="ar">الحالة</span></th></tr></thead>
+                <tbody id="crmBody"></tbody>
+              </table></div>
+              <p class="hint"><span class="en" lang="en">Your row updates in real time as you chat.</span><span class="ar" lang="ar">يتحدث صفك مباشرة أثناء المحادثة.</span></p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="dm-wrap" id="leads">
+        <div class="sec-h">
+          <div class="eyebrow"><span class="en" lang="en">Lead management system</span><span class="ar" lang="ar">نظام إدارة العملاء</span></div>
+          <h2><span class="en" lang="en">Every lead. One <span class="grad">live pipeline.</span></span><span class="ar" lang="ar">كل العملاء. في <span class="grad">مسار مباشر واحد.</span></span></h2>
+          <p><span class="en" lang="en">Drag leads between stages, click any card for the full AI timeline. Your chat above updates the board live.</span><span class="ar" lang="ar">اسحب العملاء بين المراحل، واضغط على أي بطاقة لعرض الجدول الزمني. محادثتك بالأعلى تحدّث اللوحة مباشرة.</span></p>
+        </div>
+        <div class="lm">
+          <div class="lm-top">
+            <div><h3><span class="live-dot"></span><span class="en" lang="en">Visitsly Lead Manager</span><span class="ar" lang="ar">مدير عملاء Visitsly</span></h3><small><span class="en" lang="en">AI captures, scores and follows up automatically</span><span class="ar" lang="ar">يستقبل ويقيّم ويتابع العملاء تلقائياً بالذكاء الاصطناعي</span></small></div>
+            <button class="btn" type="button" id="lmAdd">＋ <span class="en" lang="en">Capture new lead</span><span class="ar" lang="ar">استقبال عميل جديد</span></button>
+          </div>
+          <div class="lm-kpi">
+            <div><small><span class="en" lang="en">Total leads</span><span class="ar" lang="ar">إجمالي العملاء</span></small><b id="lk1">0</b></div>
+            <div><small><span class="en" lang="en">🔥 Hot leads</span><span class="ar" lang="ar">🔥 عملاء ساخنون</span></small><b id="lk2">0</b></div>
+            <div><small><span class="en" lang="en">Visits booked</span><span class="ar" lang="ar">معاينات محجوزة</span></small><b id="lk3">0</b></div>
+            <div><small><span class="en" lang="en">Conversion</span><span class="ar" lang="ar">نسبة التحويل</span></small><b id="lk4">0%</b></div>
+          </div>
+          <div class="lm-bar">
+            <input id="lmQ" type="search" data-ph-en="Search leads…" data-ph-ar="ابحث عن عميل…" placeholder="Search leads…">
+            <div class="lm-f" id="lmF">
+              <button type="button" data-f="all" class="on"><span class="en" lang="en">All</span><span class="ar" lang="ar">الكل</span></button>
+              <button type="button" data-f="hot">🔥 <span class="en" lang="en">Hot</span><span class="ar" lang="ar">ساخن</span></button>
+              <button type="button" data-f="warm">🟡 <span class="en" lang="en">Warm</span><span class="ar" lang="ar">دافئ</span></button>
+              <button type="button" data-f="cold">❄️ <span class="en" lang="en">Cold</span><span class="ar" lang="ar">بارد</span></button>
+            </div>
+            <div class="lm-f" id="lmV">
+              <button type="button" data-v="board" class="on">▦ <span class="en" lang="en">Board</span><span class="ar" lang="ar">لوحة</span></button>
+              <button type="button" data-v="list">☰ <span class="en" lang="en">List</span><span class="ar" lang="ar">قائمة</span></button>
+            </div>
+          </div>
+          <div id="lmMain"></div>
+        </div>
+      </section>
+      <div class="lm-ov" id="lmOv"></div>
+      <aside class="lm-dr" id="lmDr" aria-live="polite"></aside>
+      <div class="lm-toast" id="lmT"></div>
+
+      <section class="dm-wrap more">
+        <div class="sec-h">
+          <h2><span class="en" lang="en">More to explore</span><span class="ar" lang="ar">المزيد لتستكشفه</span></h2>
+          <p><span class="en" lang="en">Visitsly does more than chat. Try two more tools.</span><span class="ar" lang="ar">Visitsly أكثر من مجرد محادثة. جرّب أداتين إضافيتين.</span></p>
+        </div>
+        <div class="mgrid">
+          <div class="mcard">
+            <div class="mc-i">📣</div>
+            <h3><span class="en" lang="en">Bulk WhatsApp campaign</span><span class="ar" lang="ar">حملة واتساب جماعية</span></h3>
+            <p><span class="en" lang="en">Revive your old database. The AI chats with everyone who replies.</span><span class="ar" lang="ar">أعد إحياء قاعدة بياناتك القديمة. يتحدث المساعد مع كل من يرد.</span></p>
+            <label class="ml"><span class="en" lang="en">Audience</span><span class="ar" lang="ar">الجمهور</span>
+              <select id="cAud">
+                <option value="2400" data-en="Old leads (2,400)" data-ar="عملاء قدامى (2,400)">Old leads (2,400)</option>
+                <option value="1300" data-en="Portal inquiries (1,300)" data-ar="استفسارات البوابات (1,300)">Portal inquiries (1,300)</option>
+                <option value="860" data-en="Website visitors (860)" data-ar="زوار الموقع (860)">Website visitors (860)</option>
+              </select></label>
+            <button class="btn btn-primary" type="button" id="cGo"><span class="en" lang="en">Send campaign</span><span class="ar" lang="ar">إرسال الحملة</span></button>
+            <div class="bar"><i id="cBar"></i></div>
+            <div class="cres" id="cRes"></div>
+          </div>
+          <div class="mcard">
+            <div class="mc-i">📞</div>
+            <h3><span class="en" lang="en">AI voice calling</span><span class="ar" lang="ar">المكالمات الصوتية الذكية</span> <span class="tag"><span class="en" lang="en">Add-on</span><span class="ar" lang="ar">إضافة</span></span></h3>
+            <p><span class="en" lang="en">The AI calls leads who don't reply on WhatsApp and confirms the visit.</span><span class="ar" lang="ar">يتصل المساعد بالعملاء الذين لا يردون على واتساب ويؤكد المعاينة.</span></p>
+            <button class="btn btn-ghost" type="button" id="vGo">▶ <span class="en" lang="en">Play sample call</span><span class="ar" lang="ar">تشغيل مكالمة تجريبية</span></button>
+            <div class="call" id="call"></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="dm-wrap">
+        <div class="cta2">
+          <h2><span class="en" lang="en">Want this on your own leads?</span><span class="ar" lang="ar">هل تريد هذا على عملائك أنت؟</span></h2>
+          <p><span class="en" lang="en">We set it up for you. See Visitsly reply to your real inquiries in a free demo.</span><span class="ar" lang="ar">نقوم بإعداده لك. شاهد Visitsly يرد على استفساراتك الحقيقية في عرض مجاني.</span></p>
+          <div class="hero-cta" style="display:flex;gap:12px;flex-wrap:wrap;justify-content:center">
+            <a class="btn btn-wa" data-wa href="https://wa.me/919250119045?text=Hi%2C%20I%20want%20a%20free%20demo%20of%20Visitsly" target="_blank" rel="noopener" data-ev="whatsapp_click">💬 <span class="en" lang="en">Book a free demo on WhatsApp</span><span class="ar" lang="ar">احجز عرضاً مجانياً على واتساب</span></a>
+            <a class="btn btn-ghost" href="/pricing/"><span class="en" lang="en">See pricing</span><span class="ar" lang="ar">الأسعار</span></a>
+            <a class="btn btn-ghost" href="/#calculator"><span class="en" lang="en">Lost-lead calculator</span><span class="ar" lang="ar">حاسبة العملاء الضائعين</span></a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div class="wrap">
+        <div class="foot">
+          <div>
+            <a href="/" class="logo"
+              ><div class="logo-mark">🏠</div>
+              <b class="lw">Visit<span>sly</span></b></a
+            >
+            <p style="margin-top: 14px; max-width: 330px">
+              <span class="en" lang="en"
+                >The ultimate visit booking AI system for real estate. A product
+                by Deific Digital.</span
+              ><span class="ar" lang="ar"
+                >نظام حجز المعاينات العقارية الأمثل بالذكاء الاصطناعي. أحد
+                منتجات Deific Digital.</span
+              >
+            </p>
+          </div>
+          <div>
+            <h4>
+              <span class="en" lang="en">Product</span><span class="ar" lang="ar">المنتج</span>
+            </h4>
+            <ul>
+              <li>
+                <a href="/#how-it-works"
+                  ><span class="en" lang="en">How it works</span
+                  ><span class="ar" lang="ar">كيف يعمل</span></a
+                >
+              </li>
+              <li>
+                <a href="/#features"
+                  ><span class="en" lang="en">Features</span
+                  ><span class="ar" lang="ar">المزايا</span></a
+                >
+              </li>
+              <li>
+                <a href="/#calculator"
+                  ><span class="en" lang="en">ROI</span><span class="ar" lang="ar">العائد</span></a
+                >
+              </li>
+              <li>
+                <a href="/pricing/"
+                  ><span class="en" lang="en">Pricing</span
+                  ><span class="ar" lang="ar">الأسعار</span></a
+                >
+              </li>
+              <li>
+                <a href="/#faq"
+                  ><span class="en" lang="en">FAQ</span
+                  ><span class="ar" lang="ar">الأسئلة الشائعة</span></a
+                >
+              </li>
+              <li>
+                </li>
+            <li><a href="/real-estate-crm/"><span class="en" lang="en">Real estate CRM</span><span class="ar" lang="ar">نظام CRM عقاري</span></a></li><li><a href="/real-estate-whatsapp-automation/"><span class="en" lang="en">WhatsApp automation</span><span class="ar" lang="ar">أتمتة واتساب للعقارات</span></a></li><li><a href="/real-estate-lead-management/"><span class="en" lang="en">Lead management</span><span class="ar" lang="ar">إدارة العملاء المحتملين</span></a></li><li><a href="/automatic-site-visit-booking/"><span class="en" lang="en">Site visit booking</span><span class="ar" lang="ar">حجز زيارات المواقع تلقائياً</span></a></li><li><a href="/real-estate-sales-automation/"><span class="en" lang="en">Sales automation</span><span class="ar" lang="ar">أتمتة المبيعات العقارية</span></a></li><li><a href="/crm-for-real-estate-brokers/"><span class="en" lang="en">CRM for brokers</span><span class="ar" lang="ar">CRM للوسطاء العقاريين</span></a></li><li><a href="/crm-for-property-developers/"><span class="en" lang="en">CRM for developers</span><span class="ar" lang="ar">CRM للمطورين العقاريين</span></a></li><li><a href="/blog/"><span class="en" lang="en">Blog</span><span class="ar" lang="ar">المدونة</span></a></li></ul>
+          </div>
+          <div>
+            <h4><span class="en" lang="en">More</span><span class="ar" lang="ar">المزيد</span></h4>
+            <ul>
+              <li><a href="#" data-setlang="en" lang="en">English</a></li>
+              <li><a href="#" data-setlang="ar" lang="ar">العربية</a></li>
+              <li>
+                <a
+                  href="https://www.deificdigital.com"
+                  target="_blank"
+                  rel="noopener"
+                  >Deific Digital</a
+                >
+              </li>
+              <li>
+                <a href="privacy.html"
+                  ><span class="en" lang="en">Privacy Policy</span
+                  ><span class="ar" lang="ar">سياسة الخصوصية</span></a
+                >
+              </li>
+              <li>
+                <a href="terms.html"
+                  ><span class="en" lang="en">Terms of Service</span
+                  ><span class="ar" lang="ar">شروط الخدمة</span></a
+                >
+              </li>
+              <li>
+                <a href="demo.html"
+                  ><span class="en" lang="en">Live Demo</span
+                  ><span class="ar" lang="ar">عرض مباشر</span></a
+                >
+              </li>
+              <li>
+                <a href="contact.html"
+                  ><span class="en" lang="en">Contact Us</span
+                  ><span class="ar" lang="ar">تواصل معنا</span></a
+                >
+              </li>
+            </ul>
+          </div>
+          <div>
+            <h4>
+              <span class="en" lang="en">Contact</span><span class="ar" lang="ar">تواصل معنا</span>
+            </h4>
+            <ul>
+              <li>
+                <a
+                  href="https://wa.me/919250119045"
+                  target="_blank"
+                  rel="noopener"
+                   data-ev="whatsapp_click">WhatsApp: +91 92501 19045</a
+                >
+              </li>
+              <li><a href="tel:+918750200899">+91 87502 00899</a></li>
+              <li>
+                <a href="mailto:hello@deificdigital.com"
+                  >hello@deificdigital.com</a
+                >
+              </li>
+              <li>
+                <a href="mailto:uae@deificdigital.com"
+                  >uae@deificdigital.com (UAE)</a
+                >
+              </li>
+            </ul>
+          </div>
+        </div>
+        <div class="copy">
+          © <span id="yr">2026</span> Visitsly · Deific Digital.
+          <span class="en" lang="en">All rights reserved.</span
+          ><span class="ar" lang="ar">جميع الحقوق محفوظة.</span>
+        </div>
+      </div>
+    </footer>
+    <a
+      class="wa-float"
+      data-wa
+      href="https://wa.me/919250119045?text=Hi%2C%20I%20want%20a%20free%20demo%20of%20Visitsly"
+      target="_blank"
+      rel="noopener"
+      aria-label="WhatsApp"
+       data-ev="whatsapp_click"><svg width="30" height="30" viewBox="0 0 24 24" fill="#fff">
+        <path
+          d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.2 14.3c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.2-4.6-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.8s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.4.6c-.1.2-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.1 1 2 1.3 2.3 1.4.3.1.4.1.6-.1l.8-1c.2-.3.4-.2.6-.1l1.9.9c.3.1.5.2.5.3.1.2.1.7-.1 1.3z"
+        /></svg
+    ></a>
+    <script>
+      (function () {
+        var TT = {
+            en: "Live Demo: AI WhatsApp Agent for Real Estate | Visitsly",
+            ar: "عرض مباشر — Visitsly",
+          },
+          WA = {
+            en: "https://wa.me/919250119045?text=Hi%2C%20I%20want%20a%20free%20demo%20of%20Visitsly",
+            ar: "https://wa.me/919250119045?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%D8%8C%20%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%B9%D8%B1%D8%B6%D8%A7%D9%8B%20%D9%85%D8%AC%D8%A7%D9%86%D9%8A%D8%A7%D9%8B%20%D9%84%D9%86%D8%B8%D8%A7%D9%85%20Visitsly",
+          };
+        var AR_CC =
+          /^(SA|AE|QA|KW|BH|OM|JO|LB|SY|IQ|YE|EG|LY|TN|DZ|MA|SD|PS|MR|DJ|SO|KM)$/;
+        var AR_TZ =
+          /^(Asia\/(Dubai|Riyadh|Qatar|Kuwait|Bahrain|Muscat|Baghdad|Amman|Beirut|Damascus|Aden|Gaza|Hebron)|Africa\/(Cairo|Tripoli|Tunis|Algiers|Casablanca|El_Aaiun|Khartoum|Djibouti|Mogadishu|Nouakchott)|Indian\/Comoro)$/;
+        var GEO = []; /* IP-geolocation services removed (privacy/performance). Language is chosen by the EN/AR toggle. */
+        var picked = false;
+        function setLang(l, save) {
+          if (l !== "ar") l = "en";
+          var d = document.documentElement;
+          d.lang = l;
+          d.dir = l === "ar" ? "rtl" : "ltr";
+          document.title = TT[l];
+          document.querySelectorAll("[data-lang]").forEach(function (b) {
+            var on = b.getAttribute("data-lang") === l;
+            b.classList.toggle("on", on);
+            b.setAttribute("aria-pressed", on);
+          });
+          document.querySelectorAll("[data-wa]").forEach(function (a) {
+            a.href = WA[l];
+          });
+          document.getElementById("yr").textContent = new Date().getFullYear();
+          if (save) {
+            picked = true;
+            try {
+              localStorage.setItem("vsLang", l);
+            } catch (e) {}
+          }
+        }
+        document.addEventListener("click", function (e) {
+          var b =
+            e.target.closest && e.target.closest("[data-lang],[data-setlang]");
+          if (!b) return;
+          e.preventDefault();
+          setLang(
+            b.getAttribute("data-lang") || b.getAttribute("data-setlang"),
+            true,
+          );
+        });
+        document.querySelectorAll("#navLinks a").forEach(function (a) {
+          a.addEventListener("click", function () {
+            document.getElementById("navLinks").classList.remove("open");
+          });
+        });
+        function getJSON(u, ms) {
+          return new Promise(function (res, rej) {
+            var c = window.AbortController ? new AbortController() : null,
+              t = setTimeout(function () {
+                if (c) c.abort();
+                rej();
+              }, ms);
+            fetch(u, { signal: c ? c.signal : undefined, cache: "no-store" })
+              .then(function (r) {
+                if (!r.ok) throw 0;
+                return r.json();
+              })
+              .then(
+                function (j) {
+                  clearTimeout(t);
+                  res(j);
+                },
+                function (e) {
+                  clearTimeout(t);
+                  rej(e);
+                },
+              );
+          });
+        }
+        function tz() {
+          var z = "";
+          try {
+            z = Intl.DateTimeFormat().resolvedOptions().timeZone || "";
+          } catch (e) {}
+          return AR_TZ.test(z) ? "XA" : "";
+        }
+        function detect(cb) {
+          try {
+            var g = JSON.parse(localStorage.getItem("vsGeo") || "null");
+            if (g && g.c && Date.now() - g.t < 6048e5) {
+              cb(g.c);
+              return;
+            }
+          } catch (e) {}
+          var i = 0;
+          (function next() {
+            if (i >= GEO.length) {
+              cb(tz());
+              return;
+            }
+            var s = GEO[i++];
+            getJSON(s[0], 2500).then(function (j) {
+              var c = s[1](j);
+              if (c && /^[A-Za-z]{2}$/.test(c)) {
+                c = c.toUpperCase();
+                try {
+                  localStorage.setItem(
+                    "vsGeo",
+                    JSON.stringify({ c: c, t: Date.now() }),
+                  );
+                } catch (e) {}
+                cb(c);
+              } else next();
+            }, next);
+          })();
+        }
+        var saved = null,
+          q = location.search.match(/[?&]lang=(ar|en)\b/);
+        try {
+          saved = localStorage.getItem("vsLang");
+        } catch (e) {}
+        if (q) {
+          saved = q[1];
+          try {
+            localStorage.setItem("vsLang", saved);
+          } catch (e) {}
+        }
+        if (saved === "ar" || saved === "en") {
+          setLang(saved, false);
+        } else {
+          setLang(document.documentElement.lang === "ar" ? "ar" : "en", false);
+          detect(function (c) {
+            var p = null;
+            try {
+              p = localStorage.getItem("vsLang");
+            } catch (e) {}
+            /* auto-switch to Arabic by location removed; use the language toggle */
+          });
+        }
+      })();
+    </script>
+    <script>
+      (function () {
+        var root = document.documentElement;
+        function AR() { return root.lang === "ar"; }
+        function T(p) { return AR() ? p[1] : p[0]; }
+        var $ = function (i) { return document.getElementById(i); };
+        var REG = "in";
+        var INV = {
+          in: { proj: ["Skyline Residences, Noida", "سكاي لاين ريزيدنس، نويدا"], unit: ["3BHK", "3 غرف نوم"], size: ["1,450 sq ft", "1,450 قدم مربع"], price: ["₹1.25 Cr onwards", "من 1.25 كرور روبية"], loc: ["in Sector 150, Noida, 10 minutes from the Expressway", "في القطاع 150 بنويدا، على بُعد 10 دقائق من الطريق السريع"], poss: ["December 2027", "ديسمبر 2027"], plan: ["10% on booking, 40% during construction, 50% on possession", "10% عند الحجز و40% أثناء البناء و50% عند التسليم"], bud: ["My budget is ₹1.2 Cr", "ميزانيتي 1.2 كرور روبية"], src: ["Facebook Ad", "إعلان فيسبوك"] },
+          ae: { proj: ["Skyline Marina, Dubai", "سكاي لاين مارينا، دبي"], unit: ["2BR", "غرفتا نوم"], size: ["1,180 sq ft", "1,180 قدم مربع"], price: ["AED 1.45M onwards", "من 1.45 مليون درهم"], loc: ["in Dubai Marina, a 5-minute walk from the tram and the beach", "في دبي مارينا، على بُعد 5 دقائق مشياً من الترام والشاطئ"], poss: ["Q4 2027", "الربع الرابع 2027"], plan: ["20% on booking, 40% during construction, 40% on handover", "20% عند الحجز و40% أثناء البناء و40% عند التسليم"], bud: ["My budget is AED 1.4M", "ميزانيتي 1.4 مليون درهم"], src: ["Property Finder", "بروبرتي فايندر"] }
+        };
+        function V() { return INV[REG]; }
+        var RX = {
+          hi: /^\s*(hi+|hello|hey|namaste|salam|مرحبا|اهلا|أهلا|السلام)/i,
+          price: /price|cost|rate|how much|kitna|kimat|कीमत|दाम|سعر|كم |تكلفة|بكم/i,
+          loc: /where|location|locat|area|address|map|kahan|कहाँ|कहां|موقع|أين|اين|وين|عنوان/i,
+          pay: /payment|plan|emi|loan|instal|down ?payment|किस्त|دفع|تقسيط|خطة|قسط/i,
+          poss: /possession|handover|delivery|when.*(ready|complete|move)|कब|تسليم|استلام|متى/i,
+          size: /size|sq ?ft|bhk|bedroom|\bbr\b|flat|apartment|unit|available|avail|مساحة|غرف|غرفة|شقة|متاح|متوفر/i,
+          visit: /visit|see it|tour|site|view|book|meet|appointment|देख|विज़िट|معاينة|زيارة|احجز|موعد|اشوف|أشوف/i,
+          bud: /\d+(\.\d+)?\s*(cr|crore|lakh|lac|m|mn|million|k|aed)\b|budget|ميزانية|مليون|करोड़|लाख/i,
+          time: /this month|next month|this week|next week|soon|urgent|asap|immediate|today|tomorrow|in \d+ (days|weeks|months)|इस महीने|जल्दी|هذا الشهر|هذا الأسبوع|الأسبوع القادم|قريب|فور|عاجل/i
+        };
+        var PTS = { first: 12, price: 10, loc: 6, pay: 12, poss: 8, size: 6, bud: 18, time: 20, visit: 20, slot: 20 };
+        var S;
+        var chat = $("chat"), chips = $("chips"), tm = [];
+        function later(fn, ms) { tm.push(setTimeout(fn, ms)); }
+
+        function clock() { var m = 14 + S.tick++; return AR() ? "2:" + (m < 10 ? "0" : "") + m + " ص" : "2:" + (m < 10 ? "0" : "") + m + " AM"; }
+        function scroll() { chat.scrollTop = chat.scrollHeight; }
+        function addMsg(kind, html) {
+          var d = document.createElement("div");
+          d.className = "msg " + kind;
+          d.innerHTML = (kind === "bot" ? '<span class="tg">🤖 ' + T(["AI Assistant", "المساعد الذكي"]) + "</span>" : "") + html + "<time>" + clock() + "</time>";
+          chat.appendChild(d); scroll(); return d;
+        }
+        function esc(s) { return s.replace(/[&<>"]/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]; }); }
+        function typing(on) {
+          if (on) { var t = document.createElement("div"); t.className = "typing"; t.id = "typ"; t.innerHTML = "<i></i><i></i><i></i>"; chat.appendChild(t); scroll(); }
+          else { var e = $("typ"); if (e) e.remove(); }
+        }
+        function botSay(html, ms, cb) { typing(true); later(function () { typing(false); var m = addMsg("bot", html); if (cb) cb(m); }, ms || 900); }
+
+        /* ---------- steps ---------- */
+        function steps() {
+          var lis = document.querySelectorAll("#dsteps li"), act = false;
+          lis.forEach(function (li, i) {
+            var done = S.done[i], on = !done && !act;
+            if (on) act = true;
+            li.classList.toggle("done", !!done); li.classList.toggle("act", on);
+          });
+        }
+
+        /* ---------- score ---------- */
+        var curP = 0, raf;
+        function level(p) { return p >= 80 ? "ready" : p >= 60 ? "hot" : p >= 50 ? "int" : "normal"; }
+        var LBL = { normal: ["Normal lead", "عميل عادي"], int: ["Interested", "مهتم"], hot: ["🔥 Hot lead", "🔥 عميل ساخن"], ready: ["✅ Ready to buy", "✅ جاهز للشراء"] };
+        var COL = { normal: "#9aa7c7", int: "#f59e0b", hot: "#e11d48", ready: "#16a34a" };
+        function drawScore() {
+          var to = S.score, from = curP, st = null, ring = $("ring");
+          cancelAnimationFrame(raf);
+          var lv = level(to);
+          ring.style.setProperty("--c", COL[lv]);
+          var b = $("badge"); b.className = "badge " + (lv === "normal" ? "" : lv); b.textContent = T(LBL[lv]);
+          (function tick(ts) { if (!st) st = ts; var x = Math.min((ts - st) / 700, 1); curP = Math.round(from + (to - from) * x); ring.style.setProperty("--p", curP); $("ringN").textContent = curP; if (x < 1) raf = requestAnimationFrame(tick); })(performance.now());
+          drawIntent(); drawCRM();
+        }
+        function award(k) { if (S.got[k]) return false; S.got[k] = 1; S.score = Math.min(100, S.score + PTS[k]); return true; }
+        function setSum(id, v) { var e = $(id); if (e.textContent !== v) { e.textContent = v; e.classList.remove("upd2"); void e.offsetWidth; e.classList.add("upd2"); } }
+        function drawIntent() {
+          var p = S.score, k = p >= 80 ? ["Ready to buy", "جاهز للشراء"] : p >= 60 ? ["Hot — wants a visit", "ساخن — يريد معاينة"] : p >= 50 ? ["Interested", "مهتم"] : p > 0 ? ["Exploring", "يستكشف"] : null;
+          setSum("s_int", k ? T(k) : "—");
+        }
+
+        /* ---------- visits ---------- */
+        function baseDate() { var d = new Date(); d.setHours(0, 0, 0, 0); d.setDate(d.getDate() + ((6 - d.getDay() + 7) % 7 || 7)); return d; }
+        var SLOTS = [
+          { d: 0, t: ["11:00 AM", "11:00 ص"], free: true }, { d: 1, t: ["4:00 PM", "4:00 م"], free: true }, { d: 2, t: ["6:00 PM", "6:00 م"], free: true }
+        ];
+        var TAKEN = [{ d: 0, t: ["2:00 PM", "2:00 م"] }, { d: 1, t: ["11:00 AM", "11:00 ص"] }, { d: 2, t: ["10:00 AM", "10:00 ص"] }];
+        function dayStr(i, long) { var d = baseDate(); d.setDate(d.getDate() + i); return d.toLocaleDateString(AR() ? "ar-AE" : "en-GB", long ? { weekday: "short", day: "numeric", month: "short" } : { weekday: "short" }); }
+        function dayNum(i) { var d = baseDate(); d.setDate(d.getDate() + i); return d.toLocaleDateString(AR() ? "ar-AE" : "en-GB", { day: "numeric", month: "short" }); }
+        function slotLabel(i) { return dayStr(SLOTS[i].d, true) + ", " + T(SLOTS[i].t); }
+        function drawCal() {
+          var h = "";
+          for (var d = 0; d < 3; d++) {
+            h += '<div class="day"><h4>' + dayStr(d) + "<b>" + dayNum(d) + "</b></h4>";
+            var s = SLOTS[d], mine = S.slot === d;
+            h += '<div class="slot taken">' + T(TAKEN[d].t) + "</div>";
+            h += '<div class="slot ' + (mine ? "mine" : "open") + '">' + T(s.t) + (mine ? " ✓ " + T(["Demo Lead", "عميل تجريبي"]) : "") + "</div></div>";
+          }
+          $("cal").innerHTML = h;
+          var r = S.slot != null, items = [["Visit confirmed on WhatsApp", "تم تأكيد المعاينة على واتساب"], ["Google Maps location pin sent", "تم إرسال موقع خرائط جوجل"], ["Reminder — 24 hours before", "تذكير — قبل 24 ساعة"], ["Reminder — 2 hours before", "تذكير — قبل ساعتين"]];
+          $("rem").innerHTML = items.map(function (x, i) { return '<li class="' + (r ? "ok" : "") + '"><i>' + (r ? (i < 2 ? "✓" : "⏰") : "•") + "</i>" + T(x) + (r && i >= 2 ? " (" + T(["scheduled", "مجدولة"]) + ")" : "") + "</li>"; }).join("");
+        }
+
+        /* ---------- agent card + crm ---------- */
+        function agentCard() {
+          var v = V(), lead = T(["Demo Lead", "عميل تجريبي"]);
+          var txt = "🔥 " + T(["Hot lead", "عميل ساخن"]) + " — " + lead + " (" + T(["score", "التقييم"]) + " " + S.score + ")\n" +
+            "🏠 " + T(["Looking for", "يبحث عن"]) + ": " + T(v.unit) + " · " + T(v.proj) + "\n" +
+            "💰 " + T(["Budget", "الميزانية"]) + ": " + (S.bud || T(["Not shared yet", "لم تُذكر بعد"])) + "\n" +
+            "⏱️ " + T(["Timeline", "الجدول"]) + ": " + (S.time || T(["Not shared yet", "لم يُذكر بعد"])) + "\n" +
+            "📅 " + T(["Visit", "المعاينة"]) + ": " + slotLabel(S.slot) + "\n" +
+            "🧾 " + T(["AI summary: asked about", "ملخص الذكاء: سأل عن"]) + " " + (S.topics.length ? S.topics.join(", ") : T(["the project", "المشروع"])) + ". " + T(["Visit confirmed — call to close.", "تم تأكيد المعاينة — اتصل لإتمام الصفقة."]);
+          $("agent").innerHTML = '<div class="wa-card"><div class="wh"><span>🏠</span>Visitsly → Amit (' + T(["Agent", "الوكيل"]) + ")</div>" + esc(txt) + "</div>";
+        }
+        var BASE = [["Ahmed R.", ["Property Finder", "بروبرتي فايندر"], 74, "hot", ["Hot", "ساخن"]], ["Priya M.", ["99acres", "99acres"], 54, "int", ["Interested", "مهتم"]], ["James T.", ["Website", "الموقع"], 22, "normal", ["Normal", "عادي"]]];
+        function drawCRM() {
+          var lv = level(S.score), st = S.slot != null ? ["Visit booked 📅", "تم حجز المعاينة 📅"] : S.started ? ["Chatting", "قيد المحادثة"] : ["New", "جديد"];
+          var rows = '<tr class="me"><td>' + T(["Demo Lead", "عميل تجريبي"]) + "</td><td>" + T(V().src) + '</td><td><span class="pill ' + (lv === "normal" ? "" : lv) + '">' + S.score + "</span></td><td>" + T(st) + "</td></tr>";
+          BASE.forEach(function (b) { rows += "<tr><td>" + b[0] + "</td><td>" + T(b[1]) + '</td><td><span class="pill ' + b[3] + '">' + b[2] + "</span></td><td>" + T(b[4]) + "</td></tr>"; });
+          $("crmBody").innerHTML = rows;
+          function k(id, v) { var e = $(id); if (e.textContent != v) { e.textContent = v; e.classList.remove("bump"); void e.offsetWidth; e.classList.add("bump"); } }
+          k("k1", 128 + (S.started ? 1 : 0)); k("k2", 34 + (S.score >= 60 ? 1 : 0)); k("k3", 19 + (S.slot != null ? 1 : 0)); if (window.LM) LM.sync({ score: S.score, slot: S.slot, started: S.started, bud: S.bud, reg: REG, vis: S.slot != null ? slotLabel(S.slot) : "" });
+        }
+
+        /* ---------- tabs ---------- */
+        function tab(t) {
+          document.querySelectorAll("#dtabs button").forEach(function (b) { var on = b.getAttribute("data-t") === t; b.classList.toggle("on", on); if (on) b.classList.remove("ping"); });
+          document.querySelectorAll(".tp").forEach(function (p) { p.classList.toggle("on", p.getAttribute("data-p") === t); });
+        }
+        function ping(t) { var b = document.querySelector('#dtabs button[data-t="' + t + '"]'); if (b && !b.classList.contains("on")) b.classList.add("ping"); }
+        $("dtabs").addEventListener("click", function (e) { var b = e.target.closest("button"); if (b) tab(b.getAttribute("data-t")); });
+
+        /* ---------- chips ---------- */
+        var CH = {
+          price: ["What is the price?", "كم السعر؟"], pay: ["Is there a payment plan?", "هل توجد خطة دفع؟"], loc: ["Where is it located?", "أين الموقع؟"],
+          poss: ["When is possession?", "متى التسليم؟"], size: null, bud: null, time: ["I want to buy this month", "أريد الشراء هذا الشهر"]
+        };
+        function chipText(k) { var v = V(); if (k === "size") return T(["Is a " + v.unit[0] + " available?", "هل تتوفر شقة " + v.unit[1] + "؟"]); if (k === "bud") return T(v.bud); return T(CH[k]); }
+        function drawChips() {
+          chips.innerHTML = "";
+          if (S.slot != null) return;
+          var order = ["price", "size", "pay", "bud", "time", "loc", "poss"], n = 0;
+          order.forEach(function (k) { if (!S.asked[k] && n < 3) { n++; mk(chipText(k), k, false); } });
+          mk(T(["📅 I want to visit", "📅 أريد زيارة الموقع"]), "visit", true);
+          function mk(txt, k, cta) { var b = document.createElement("button"); b.type = "button"; b.textContent = txt; if (cta) b.className = "cta"; b.onclick = function () { userSay(txt); }; chips.appendChild(b); }
+        }
+
+        /* ---------- conversation ---------- */
+        function userSay(text) {
+          text = text.trim(); if (!text || S.busy) return;
+          S.busy = true; chips.innerHTML = "";
+          addMsg("me", esc(text));
+          var first = !S.started; S.started = true;
+          if (first) { award("first"); S.done[2] = true; steps(); }
+          var v = V(), segs = [], hit = {};
+          Object.keys(RX).forEach(function (k) { if (RX[k].test(text)) hit[k] = 1; });
+          if (hit.hi && Object.keys(hit).length === 1) segs.push(T(["Hello again! 😊 How can I help you with " + v.proj[0] + "?", "أهلاً بك مجدداً! 😊 كيف أساعدك بخصوص " + v.proj[1] + "؟"]));
+          if (hit.size) { S.asked.size = 1; award("size"); S.need = true; S.topics.push(T(["availability", "التوفر"])); segs.push(T(["Yes, " + v.unit[0] + " units (" + v.size[0] + ") are available in " + v.proj[0] + ". 🏠", "نعم، وحدات " + v.unit[1] + " (" + v.size[1] + ") متاحة في " + v.proj[1] + ". 🏠"])); }
+          if (hit.price) { S.asked.price = 1; award("price"); S.topics.push(T(["price", "السعر"])); segs.push(T([v.unit[0] + " units start at " + v.price[0] + " with a flexible payment plan.", "تبدأ وحدات " + v.unit[1] + " " + v.price[1] + " مع خطة دفع مرنة."])); }
+          if (hit.pay) { S.asked.pay = 1; award("pay"); S.topics.push(T(["payment plan", "خطة الدفع"])); segs.push(T(["Payment plan: " + v.plan[0] + ". Home loans from leading banks are available.", "خطة الدفع: " + v.plan[1] + ". تتوفر قروض عقارية من البنوك الكبرى."])); }
+          if (hit.poss) { S.asked.poss = 1; award("poss"); S.topics.push(T(["possession", "التسليم"])); segs.push(T(["Possession is planned for " + v.poss[0] + ".", "التسليم مخطط له في " + v.poss[1] + "."])); }
+          if (hit.loc) { S.asked.loc = 1; award("loc"); S.topics.push(T(["location", "الموقع"])); segs.push(T(["It is " + v.loc[0] + ". I will send the exact map pin once you book a visit. 📍", "المشروع " + v.loc[1] + ". سأرسل موقع الخريطة بعد حجز المعاينة. 📍"])); }
+          if (hit.bud) { S.asked.bud = 1; award("bud"); var bm = text.match(/(₹|aed|rs\.?)?\s*\d+(\.\d+)?\s*(cr|crore|lakh|lac|m|mn|million|k)?/i); S.bud = bm && /\d/.test(bm[0]) ? bm[0].trim() : T(["Shared", "تمت مشاركتها"]); setSum("s_bud", S.bud); segs.push(T(["Thanks, noted your budget. 👍 That fits our " + v.unit[0] + " options.", "شكراً، سجلت ميزانيتك. 👍 تناسب خيارات " + v.unit[1] + " لدينا."])); }
+          if (hit.time) { S.asked.time = 1; award("time"); var tmx = text.match(RX.time); S.time = tmx ? tmx[0] : ""; setSum("s_time", S.time); segs.push(T(["Great, you are planning soon — the best time to see it in person.", "رائع، تخطط قريباً — أفضل وقت لرؤيته على أرض الواقع."])); }
+          if (S.need || hit.size) setSum("s_need", T(v.unit) + " · " + T(v.proj));
+          var wantsVisit = !!hit.visit;
+          if (wantsVisit) { award("visit"); S.topics.push(T(["site visit", "المعاينة"])); }
+          if (!segs.length && !wantsVisit) segs.push(T(["Good question! I can share price, payment plan, location and possession for " + v.proj[0] + ". Or I can book you a site visit. 📅", "سؤال ممتاز! يمكنني إخبارك بالسعر وخطة الدفع والموقع والتسليم لمشروع " + v.proj[1] + ". أو أحجز لك معاينة. 📅"]));
+          S.msgs++;
+          drawScore();
+          var html = segs.join("<br><br>");
+          if (wantsVisit && S.slot == null) {
+            var intro = (html ? html + "<br><br>" : "") + T(["Let's get you a site visit. Pick a slot:", "لنحجز لك معاينة. اختر موعداً:"]);
+            botSay(intro, 1000, function (m) {
+              var w = document.createElement("div"); w.className = "slots";
+              SLOTS.forEach(function (s, i) { var b = document.createElement("button"); b.type = "button"; b.textContent = "📅 " + slotLabel(i); b.onclick = function () { pickSlot(i, w); }; w.appendChild(b); });
+              m.insertBefore(w, m.querySelector("time")); scroll(); S.busy = false;
+              tab("visit"); drawCal(); steps();
+            });
+            return;
+          }
+          if (S.msgs >= 2 && !wantsVisit) html += "<br><br>" + T(["Would you like to see it in person? I can book a site visit for you. 📅", "هل تحب رؤيته على أرض الواقع؟ يمكنني حجز معاينة لك. 📅"]);
+          botSay(html, 1000, function () { S.busy = false; drawChips(); });
+        }
+        function pickSlot(i, wrap) {
+          if (S.slot != null) return;
+          S.slot = i; S.busy = true;
+          wrap.querySelectorAll("button").forEach(function (b) { b.disabled = true; });
+          addMsg("me", "📅 " + slotLabel(i));
+          award("slot"); drawScore(); drawCal(); setSum("s_vis", slotLabel(i));
+          S.done[3] = true; steps(); tab("visit");
+          var v = V();
+          botSay("✅ " + T(["Your visit is confirmed for <b>" + slotLabel(i) + "</b>. I've sent the location and I will remind you before the visit. See you at " + v.proj[0] + "!", "تم تأكيد معاينتك يوم <b>" + slotLabel(i) + "</b>. أرسلت الموقع وسأذكّرك قبل المعاينة. بانتظارك في " + v.proj[1] + "!"]) + '<div class="pin">📍 ' + T(v.proj) + "</div>", 1100, function () {
+            S.busy = false; chips.innerHTML = "";
+            later(function () { S.done[4] = true; steps(); agentCard(); ping("agent"); tab("agent"); ping("crm"); }, 1200);
+            later(function () { addMsg("bot", "🎉 " + T(["That was the whole flow — no manual work from your team. Explore the tabs on the right, or press ↻ to try again.", "هذه هي الدورة كاملة — دون أي عمل يدوي من فريقك. استكشف التبويبات على اليمين أو اضغط ↻ للتجربة مرة أخرى."])); }, 2600);
+          });
+        }
+
+        /* ---------- start / reset ---------- */
+        function reset() {
+          tm.forEach(clearTimeout); tm = []; cancelAnimationFrame(raf); typing(false);
+          S = { score: 0, got: {}, asked: {}, topics: [], bud: "", time: "", slot: null, started: false, busy: true, msgs: 0, tick: 0, need: false, done: [false, false, false, false, false] };
+          curP = 0; chat.innerHTML = ""; chips.innerHTML = "";
+          ["s_need", "s_bud", "s_time", "s_vis"].forEach(function (i) { $(i).textContent = "—"; });
+          $("agent").innerHTML = '<div class="empty">' + T(["Book a visit in the chat to see the alert your agent receives.", "احجز معاينة في المحادثة لترى التنبيه الذي يصل إلى الوكيل."]) + "</div>";
+          document.querySelectorAll("#dtabs button").forEach(function (b) { b.classList.remove("ping"); });
+          tab("score"); drawScore(); drawCal(); steps();
+          var lt = $("ltoast"); lt.classList.remove("show");
+          later(function () { lt.innerHTML = "🔔 <b>" + T(["New lead: Demo Lead", "عميل جديد: عميل تجريبي"]) + "</b> · " + T(V().src) + " · " + (AR() ? "2:14 ص" : "2:14 AM"); lt.classList.add("show"); S.done[0] = true; steps(); }, 300);
+          later(function () {
+            var v = V();
+            botSay(T(["Hi 👋 Thanks for your interest in <b>" + v.proj[0] + "</b>! I'm the Visitsly AI assistant. Ask me anything — price, location, payment plan — or tap a suggestion below.", "مرحباً 👋 شكراً لاهتمامك بـ<b>" + v.proj[1] + "</b>! أنا مساعد Visitsly الذكي. اسألني عن أي شيء — السعر أو الموقع أو خطة الدفع — أو اختر اقتراحاً بالأسفل."]), 1100, function () { S.done[1] = true; steps(); S.busy = false; drawChips(); });
+          }, 900);
+        }
+        $("chatForm").addEventListener("submit", function (e) { e.preventDefault(); var i = $("chatIn"); var t = i.value; i.value = ""; userSay(t); });
+        $("restart").onclick = reset;
+        document.querySelectorAll("[data-reg]").forEach(function (b) {
+          b.addEventListener("click", function () {
+            REG = b.getAttribute("data-reg");
+            document.querySelectorAll("[data-reg]").forEach(function (x) { var on = x === b; x.classList.toggle("on", on); x.setAttribute("aria-pressed", on); });
+            reset();
+          });
+        });
+
+        /* ---------- campaign ---------- */
+        var fmt = new Intl.NumberFormat("en-US");
+        $("cGo").onclick = function () {
+          var n = +$("cAud").value, bar = $("cBar"), res = $("cRes"), p = 0, btn = this;
+          res.innerHTML = ""; btn.disabled = true; bar.style.width = "0";
+          var iv = setInterval(function () {
+            p += 8; bar.style.width = Math.min(p, 100) + "%";
+            if (p >= 100) {
+              clearInterval(iv); btn.disabled = false;
+              var del = Math.round(n * 0.98), rep = Math.round(n * 0.14), vis = Math.round(rep * 0.12);
+              res.innerHTML = '<div><b>' + fmt.format(del) + "</b><small>" + T(["Delivered", "تم التسليم"]) + "</small></div><div><b>" + fmt.format(rep) + "</b><small>" + T(["Replied to AI", "ردوا على المساعد"]) + "</small></div><div><b>~" + fmt.format(vis) + "</b><small>" + T(["Visits booked", "معاينات محجوزة"]) + "</small></div>";
+            }
+          }, 120);
+        };
+        /* ---------- voice call ---------- */
+        var callT = [];
+        $("vGo").onclick = function () {
+          callT.forEach(clearTimeout); callT = []; var box = $("call"), v = V(); box.innerHTML = "";
+          var L = [
+            ["ai", T(["Hello! This is the Visitsly assistant calling about " + v.proj[0] + ". You asked about a " + v.unit[0] + " earlier — do you have a minute?", "مرحباً! أنا مساعد Visitsly أتصل بخصوص " + v.proj[1] + ". سألت سابقاً عن " + v.unit[1] + " — هل لديك دقيقة؟"])],
+            ["ld", T(["Yes, tell me.", "نعم، تفضل."])],
+            ["ai", T(["Great. I can see you were looking at the " + v.unit[0] + ", around " + v.size[0] + ". Is that the size you want, or should we compare other options?", "ممتاز. أرى أنك كنت تبحث عن " + v.unit[1] + " بمساحة " + v.size[1] + ". هل هذه المساحة مناسبة لك أم تفضّل مقارنة خيارات أخرى؟"])],
+            ["ld", T(["This size is fine. What's the price?", "المساحة مناسبة. كم السعر؟"])],
+            ["ai", T(["Prices are " + v.price[0] + ". The project is " + v.loc[0] + ", and possession is " + v.poss[0] + ".", "الأسعار " + v.price[1] + ". المشروع " + v.loc[1] + "، والتسليم في " + v.poss[1] + "."])],
+            ["ld", T(["Okay. And what's the payment plan?", "جيد. وما هي خطة الدفع؟"])],
+            ["ai", T(["The plan is " + v.plan[0] + ". Does that work for your budget?", "خطة الدفع: " + v.plan[1] + ". هل هذا مناسب لميزانيتك؟"])],
+            ["ld", T(["Yes, that works. Can I see the property in person?", "نعم، مناسب. هل يمكنني زيارة الموقع؟"])],
+            ["ai", T(["Great. Would Saturday at 11 AM work for a site visit?", "ممتاز. هل يناسبك السبت الساعة 11 صباحاً للمعاينة؟"])],
+            ["ld", T(["Saturday is fine, but 11 is a bit early. Can we do 12 PM?", "السبت مناسب، لكن الساعة 11 مبكرة قليلاً. هل يمكن الساعة 12 ظهراً؟"])],
+            ["ai", T(["Sure, 12 PM is available. I'll book Saturday at 12 PM and send the address on WhatsApp. Anything else you'd like to know?", "بالتأكيد، الساعة 12 ظهراً متاحة. سأحجز لك يوم السبت الساعة 12 ظهراً وأرسل لك العنوان عبر واتساب. هل تريد معرفة أي شيء آخر؟"])],
+            ["ld", T(["No, that's all. Thank you.", "لا، هذا كل شيء. شكراً لك."])],
+            ["ai", T(["Thank you! See you on Saturday. Have a great day.", "شكراً لك! نراك يوم السبت. أتمنى لك يوماً سعيداً."])],
+            ["ok", T(["✅ Visit confirmed · WhatsApp reminder sent", "✅ تم تأكيد المعاينة · أُرسل تذكير واتساب"])]
+          ];
+          L.forEach(function (l, i) { callT.push(setTimeout(function () { var d = document.createElement("div"); d.className = l[0]; d.innerHTML = (l[0] === "ai" ? "<b>🤖 AI</b>" : l[0] === "ld" ? "<b>" + T(["Lead", "العميل"]) + "</b>" : "") + l[1]; box.appendChild(d); box.scrollTop = box.scrollHeight; }, i * 1600)); });
+        };
+
+        /* ---------- i18n sync ---------- */
+        function sync() {
+          document.querySelectorAll("[data-ph-en]").forEach(function (e) { e.placeholder = e.getAttribute(AR() ? "data-ph-ar" : "data-ph-en"); });
+          document.querySelectorAll("option[data-en]").forEach(function (o) { o.textContent = o.getAttribute(AR() ? "data-ar" : "data-en"); });
+          $("cRes").innerHTML = ""; $("cBar").style.width = "0"; $("call").innerHTML = ""; callT.forEach(clearTimeout);
+        }
+        var last = root.lang;
+        new MutationObserver(function () { if (root.lang !== last) { last = root.lang; sync(); reset(); } }).observe(root, { attributes: true, attributeFilter: ["lang"] });
+        sync(); reset();
+      })();
+    </script>
+    <script>
+      (function () {
+        var root = document.documentElement, $ = function (i) { return document.getElementById(i); };
+        function AR() { return root.lang === "ar"; }
+        function T(p) { return AR() ? p[1] : p[0]; }
+        var ST = [["New", "جديد", "#38bdf8"], ["Chatting", "قيد المحادثة", "#6366f1"], ["Visit booked", "معاينة محجوزة", "#f59e0b"], ["Negotiation", "تفاوض", "#e11d48"], ["Won", "تم البيع", "#16a34a"]];
+        var SRC = { fb: ["Facebook Ad", "إعلان فيسبوك"], pf: ["Property Finder", "بروبرتي فايندر"], n9: ["99acres", "99acres"], web: ["Website", "الموقع"], wa: ["WhatsApp click", "نقرة واتساب"], ig: ["Instagram", "إنستجرام"] };
+        var L = [
+          { n: ["Rohit Sharma", "Ahmed R."], s: "fb", sc: 88, st: 3, b: ["₹1.3 Cr", "AED 1.5M"], a: "Amit", t: ["2h ago", "قبل ساعتين"], fu: ["Call today 5 PM", "اتصال اليوم 5 م"] },
+          { n: ["Neha Gupta", "Fatima K."], s: "n9", sc: 76, st: 2, b: ["₹1.2 Cr", "AED 1.4M"], a: "Sara", t: ["4h ago", "قبل 4 ساعات"], fu: ["Visit tomorrow 11 AM", "معاينة غداً 11 ص"] },
+          { n: ["Vikram Singh", "James T."], s: "web", sc: 64, st: 1, b: ["₹95 L", "AED 1.1M"], a: "Amit", t: ["5h ago", "قبل 5 ساعات"] },
+          { n: ["Anjali Verma", "Omar S."], s: "ig", sc: 52, st: 1, b: ["₹1.1 Cr", "AED 1.3M"], a: "Sara", t: ["1d ago", "قبل يوم"] },
+          { n: ["Karan Mehta", "Layla H."], s: "wa", sc: 30, st: 0, b: ["₹80 L", "AED 900K"], a: "Amit", t: ["10m ago", "قبل 10 دقائق"] },
+          { n: ["Pooja Nair", "Yusuf A."], s: "pf", sc: 92, st: 4, b: ["₹1.4 Cr", "AED 1.6M"], a: "Sara", t: ["2d ago", "قبل يومين"] },
+          { n: ["Sanjay Rao", "Sara M."], s: "fb", sc: 41, st: 0, b: ["₹90 L", "AED 1M"], a: "Amit", t: ["25m ago", "قبل 25 دقيقة"] }
+        ];
+        var POOL = [["Meera Joshi", "Khalid N."], ["Arjun Kapoor", "Noor A."], ["Isha Malhotra", "Hassan B."], ["Dev Patel", "Mariam Z."]], SK = ["fb", "ig", "wa", "web", "n9"];
+        var D = { score: 0, slot: null, started: false, reg: "in", vis: "" }, f = "all", q = "", view = "board", cur = null, ex = 0, drag = null;
+        function r() { return D.reg === "ae" ? 1 : 0; }
+        function dst() { return D.slot != null ? 2 : D.started ? 1 : 0; }
+        function all() {
+          var demo = { id: "demo", live: 1, n: [T(["Demo Lead", "عميل تجريبي"]), T(["Demo Lead", "عميل تجريبي"])], s: D.reg === "ae" ? "pf" : "fb", sc: D.score, st: dst(), b: [D.bud || "—", D.bud || "—"], a: "Amit", t: [T(["just now", "الآن"]), T(["just now", "الآن"])] };
+          L.forEach(function (x, i) { x.id = i; });
+          return [demo].concat(L);
+        }
+        function lv(s) { return s >= 60 ? "hot" : s >= 40 ? "int" : "normal"; }
+        function ok(x) { if (q && x.n[r()].toLowerCase().indexOf(q) < 0) return false; return f === "all" || (f === "hot" && x.sc >= 60) || (f === "warm" && x.sc >= 40 && x.sc < 60) || (f === "cold" && x.sc < 40); }
+        function card(x) {
+          return '<div class="lm-card' + (x.live ? " live" : "") + '" data-id="' + x.id + '"' + (x.live ? "" : ' draggable="true"') + '><div class="lm-r1"><span>' + x.n[r()] + (x.live ? '<span class="lm-tag">LIVE</span>' : "") + '</span><span class="pill ' + lv(x.sc) + '">' + x.sc + '</span></div><div class="lm-r2"><span>' + T(SRC[x.s]) + " · " + x.b[r()] + '</span><span class="lm-av" title="' + x.a + '">' + x.a[0] + "</span></div>" + (x.fu ? '<div class="lm-fu">⏰ ' + T(x.fu) + "</div>" : "") + "</div>";
+        }
+        function bump(id, v) { var e = $(id); if (e.textContent != v) { e.textContent = v; e.classList.remove("bump"); void e.offsetWidth; e.classList.add("bump"); } }
+        function render() {
+          var A = all(), vis = A.filter(ok);
+          bump("lk1", A.length); bump("lk2", A.filter(function (x) { return x.sc >= 60; }).length); bump("lk3", A.filter(function (x) { return x.st >= 2; }).length);
+          bump("lk4", Math.round(A.filter(function (x) { return x.st === 4; }).length / A.length * 100) + "%");
+          var h = "";
+          if (view === "board") {
+            h = '<div class="lm-board" id="lmBoard">' + ST.map(function (s, i) {
+              var c = vis.filter(function (x) { return x.st === i; });
+              return '<div class="lm-col" data-col="' + i + '"><div class="lm-ch" style="--c:' + s[2] + '"><i></i>' + T(s) + "<em>" + c.length + "</em></div>" + (c.length ? c.map(card).join("") : '<div class="lm-empty">' + T(["Drop leads here", "أفلت العملاء هنا"]) + "</div>") + "</div>";
+            }).join("") + "</div>";
+          } else {
+            h = '<div class="lm-list"><div class="tbl-w"><table class="tbl"><thead><tr><th>' + T(["Lead", "العميل"]) + "</th><th>" + T(["Source", "المصدر"]) + "</th><th>" + T(["Budget", "الميزانية"]) + "</th><th>" + T(["Stage", "المرحلة"]) + "</th><th>" + T(["Score", "التقييم"]) + "</th><th>" + T(["Agent", "الوكيل"]) + "</th></tr></thead><tbody>" +
+              vis.map(function (x) { return '<tr data-id="' + x.id + '"><td>' + x.n[r()] + (x.live ? '<span class="lm-tag">LIVE</span>' : "") + "</td><td>" + T(SRC[x.s]) + "</td><td>" + x.b[r()] + '</td><td><span class="pill ' + (x.st === 4 ? "ready" : x.st >= 2 ? "int" : "") + '">' + T(ST[x.st]) + '</span></td><td><span class="pill ' + lv(x.sc) + '">' + x.sc + "</span></td><td>" + x.a + "</td></tr>"; }).join("") + "</tbody></table></div></div>";
+          }
+          $("lmMain").innerHTML = h;
+          if (cur != null) drawer(cur, 1);
+        }
+        function find(id) { return all().filter(function (x) { return String(x.id) === String(id); })[0]; }
+        function toast(m) { var t = $("lmT"); t.textContent = m; t.classList.add("on"); clearTimeout(t._h); t._h = setTimeout(function () { t.classList.remove("on"); }, 2600); }
+        function drawer(id, keep) {
+          var x = find(id); if (!x) return; cur = id;
+          var ev = [[T(["Lead captured from ", "تم استقبال العميل من "]) + T(SRC[x.s]), T(["AI replied in 3 seconds", "رد المساعد خلال 3 ثوانٍ"])], [T(["AI chat started — budget & intent captured", "بدأت محادثة الذكاء — تم حفظ الميزانية والنية"]), T(["Score: ", "التقييم: "]) + x.sc], [T(["Site visit booked & location sent", "تم حجز المعاينة وإرسال الموقع"]), x.live && D.vis ? D.vis : T(["Reminders scheduled", "تم جدولة التذكيرات"])], [T(["Agent alerted on WhatsApp — negotiating", "تم تنبيه الوكيل — مرحلة التفاوض"]), x.a], [T(["Deal closed 🎉", "تم إغلاق الصفقة 🎉"]), T(["Booking amount received", "تم استلام مبلغ الحجز"])]];
+          var nx = x.st < 4 ? T(ST[x.st + 1]) : "";
+          $("lmDr").innerHTML = '<button class="lm-x" type="button" id="lmX" aria-label="Close">✕</button><div class="sub">' + T(ST[x.st]) + '</div><h3>' + x.n[r()] + '</h3><span class="pill ' + lv(x.sc) + '">' + T(["Score", "التقييم"]) + " " + x.sc + '</span><div class="grid2"><div><small>' + T(["Source", "المصدر"]) + "</small><b>" + T(SRC[x.s]) + "</b></div><div><small>" + T(["Budget", "الميزانية"]) + "</small><b>" + x.b[r()] + "</b></div><div><small>" + T(["Assigned agent", "الوكيل"]) + "</small><b>" + x.a + "</b></div><div><small>" + T(["Last activity", "آخر نشاط"]) + "</small><b>" + T(x.t) + "</b></div></div><b>" + T(["AI timeline", "الجدول الزمني"]) + '</b><ul class="lm-tl">' + ev.slice(0, x.st + 1).map(function (e) { return "<li>" + e[0] + "<small>" + e[1] + "</small></li>"; }).join("") + '</ul><div class="lm-act">' +
+            '<a class="btn btn-wa" target="_blank" rel="noopener" href="https://wa.me/919250119045?text=' + encodeURIComponent("Hi, I want a free demo of Visitsly") + '" data-ev="whatsapp_click">💬 ' + T(["Message on WhatsApp", "راسل على واتساب"]) + "</a>" +
+            (x.live || x.st > 3 ? "" : '<button class="btn btn-primary" type="button" id="lmNx">→ ' + T(["Move to ", "انقل إلى "]) + nx + "</button>") + "</div>";
+          $("lmDr").classList.add("on"); $("lmOv").classList.add("on");
+          $("lmX").onclick = close; var b = $("lmNx"); if (b) b.onclick = function () { x.st++; x.sc = Math.min(100, x.sc + 8); toast("✅ " + x.n[r()] + " → " + T(ST[x.st])); render(); };
+        }
+        function close() { cur = null; $("lmDr").classList.remove("on"); $("lmOv").classList.remove("on"); }
+        $("lmOv").onclick = close;
+        document.addEventListener("keydown", function (e) { if (e.key === "Escape") close(); });
+        $("lmMain").addEventListener("click", function (e) { var c = e.target.closest("[data-id]"); if (c) drawer(c.getAttribute("data-id")); });
+        $("lmMain").addEventListener("dragstart", function (e) { var c = e.target.closest(".lm-card"); if (!c) return; drag = c.getAttribute("data-id"); c.classList.add("drag"); e.dataTransfer.setData("text/plain", drag); });
+        $("lmMain").addEventListener("dragend", function () { drag = null; render(); });
+        $("lmMain").addEventListener("dragover", function (e) { var c = e.target.closest(".lm-col"); if (c && drag != null) { e.preventDefault(); document.querySelectorAll(".lm-col").forEach(function (k) { k.classList.toggle("over", k === c); }); } });
+        $("lmMain").addEventListener("drop", function (e) { var c = e.target.closest(".lm-col"); if (!c || drag == null) return; e.preventDefault(); var x = find(drag), to = +c.getAttribute("data-col"); if (x && x.st !== to) { x.st = to; toast("✅ " + x.n[r()] + " → " + T(ST[to])); } drag = null; render(); });
+        $("lmQ").addEventListener("input", function () { q = this.value.trim().toLowerCase(); render(); });
+        $("lmF").addEventListener("click", function (e) { var b = e.target.closest("button"); if (!b) return; f = b.getAttribute("data-f"); document.querySelectorAll("#lmF button").forEach(function (k) { k.classList.toggle("on", k === b); }); render(); });
+        $("lmV").addEventListener("click", function (e) { var b = e.target.closest("button"); if (!b) return; view = b.getAttribute("data-v"); document.querySelectorAll("#lmV button").forEach(function (k) { k.classList.toggle("on", k === b); }); render(); });
+        $("lmAdd").onclick = function () {
+          var p = POOL[ex % POOL.length], s = SK[ex % SK.length]; ex++;
+          L.push({ n: p, s: s, sc: 20 + Math.floor(Math.random() * 25), st: 0, b: ["₹1 Cr", "AED 1.2M"], a: ex % 2 ? "Amit" : "Sara", t: [T(["just now", "الآن"]), T(["just now", "الآن"])] });
+          toast("🔔 " + T(["New lead captured — AI is replying: ", "عميل جديد — المساعد يرد: "]) + p[r()]); render();
+        };
+        window.LM = { sync: function (d) { D = d; render(); } };
+        var last = root.lang;
+        new MutationObserver(function () { if (root.lang !== last) { last = root.lang; $("lmQ").placeholder = $("lmQ").getAttribute(AR() ? "data-ph-ar" : "data-ph-en"); render(); } }).observe(root, { attributes: true, attributeFilter: ["lang"] });
+        render();
+      })();
+    </script>
+  </body>
+</html>
