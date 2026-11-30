@@ -14,7 +14,7 @@ Static website for Visitsly (AI real estate CRM and WhatsApp sales automation, U
 /pricing/                          Pricing (AED)
 /india/                            India hub (INR)
 /blog/                             Blog index + articles
-demo.html  contact.html  privacy.html  terms.html
+/demo/  /contact/  /privacy/  /terms/   (folder/index.html, clean URLs)
 robots.txt  sitemap.xml  favicon.ico  og-image.png
 assets/css/saas.css                Design layer used by the original pages
 assets/css/pages.css               Shared styles for the landing pages and blog
@@ -25,4 +25,4 @@ assets/img/                        Logo, favicons
 Run locally from the project root: `python3 -m http.server 8000` and open http://localhost:8000
 (Links are root-relative, so serve from the project root; opening files directly via file:// will not resolve them.)
 
-"Book free demo" buttons go to /contact.html (form opens WhatsApp). Analytics: no GA4 tag is installed; see IMPLEMENTATION-REPORT.txt.
+"Book free demo" buttons go to https://visitsly.com/login. Analytics: no GA4 tag is installed; see IMPLEMENTATION-REPORT.txt.
