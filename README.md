@@ -25,4 +25,4 @@ assets/img/                        Logo, favicons
 Run locally from the project root: `python3 -m http.server 8000` and open http://localhost:8000
 (Links are root-relative, so serve from the project root; opening files directly via file:// will not resolve them.)
 
-"Book free demo" buttons go to https://visitsly.com/login. Analytics: no GA4 tag is installed; see IMPLEMENTATION-REPORT.txt.
+"Signup for free" buttons go to https://visitsly.com/login. Analytics: no GA4 tag is installed; see IMPLEMENTATION-REPORT.txt.
